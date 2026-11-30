@@ -32,7 +32,27 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+      margin-bottom: 0em;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-445e7e3b1c5f75a9ba11066bf069e70f.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -181,10 +201,29 @@ Rick Gilmore
 <h1>Preliminaries</h1>
 
 </section>
+<section class="slide level2">
+
+<div id="fig-thank-you-very-much" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-thank-you-very-much-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe width="1280" height="450" src="https://www.youtube.com/embed/Dkq7WZTzkLQ?si=2e7GDVr7nJHNqNya" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
+</iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-thank-you-very-much-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: <span class="citation" data-cites="MrChristmasClips2011-qz">MrChristmasClips (<a href="#/references" role="doc-biblioref" onclick="">2011</a>)</span>
+</figcaption>
+</figure>
+</div>
+</section>
 <section id="announcements" class="slide level2">
 <h2>Announcements</h2>
 <ul>
-<li>Exam 4</li>
+<li>Slight tweak to schedule</li>
+<li>Exam 4
+<ul>
+<li>Wednesday, December 16, 2026, 4:40p - 6:30p, Business Building 007</li>
+<li>40 questions + bonus</li>
+</ul></li>
 <li>SEEQ scores now <a href="https://seeq-student-client.k8s.psu.edu/">live</a></li>
 </ul>
 </section>
@@ -202,7 +241,7 @@ Rick Gilmore
 <section id="motor-system" class="slide level2">
 <h2>Motor system</h2>
 <ul>
-<li>What motor neuron fibers ennervate extrafusal vs.&nbsp;intrafusal muscle fibers?</li>
+<li>What motor neuron fibers ennervate extrafusal and intrafusal muscle fibers?</li>
 <li>What neurotransmitter do motor neurons release onto skeletal muscle fibers?</li>
 <li>What does the myotatic stretch reflex do, and why is it important?</li>
 </ul>
@@ -211,8 +250,8 @@ Rick Gilmore
 <h2>Amygdala</h2>
 <ul>
 <li>Where is it located?</li>
-<li>What diencephalon structure does it provide input to?</li>
-<li>Is amygdala fMRI activity selective responsive to fear provoking stimuli?</li>
+<li>What structure in the diencephalon does it provide input to?</li>
+<li>Is amygdala fMRI activity selectively responsive to fear provoking stimuli?</li>
 </ul>
 </section>
 <section id="neuroscience-of-emotion-stress" class="slide level2">
@@ -254,25 +293,35 @@ Rick Gilmore
 <li>What questions do interoceptive systems provide answers to?</li>
 <li>What properties do cutaneous receptors in the skin provide information about?</li>
 <li>What causes room-temperature foods to taste “spicy” and feel “hot”?</li>
-<li>What is the relationship between speed, axon diameter, and myelination?</li>
-<li>What is the relationship between receptive field size and sensory precision/acuity?</li>
 </ul>
 </section>
 <section id="perceptual-systems-1" class="slide level2">
 <h2>Perceptual systems</h2>
 <ul>
+<li>What is the relationship between speed, axon diameter, and myelination?</li>
+<li>What is the relationship between receptive field size and sensory precision/acuity?</li>
 <li>What nuclei in the thalamus process somatosensory and visual information?</li>
-<li>Which lobes of the brain provide homes to primary motor, somatosensory, visual, and auditory cortex?</li>
-<li>What contribution to vision do the cornea and lens make?</li>
-<li>What cones contribute to the perception of green and red hues? Are their peak sensitivities to light wavelength close or far apart?</li>
 </ul>
 </section>
 <section id="perceptual-systems-2" class="slide level2">
 <h2>Perceptual systems</h2>
 <ul>
+<li>Which lobes of the brain provide homes to primary motor, somatosensory, visual, and auditory cortex?</li>
+<li>What contribution to vision do the cornea and lens make?</li>
+<li>What cones contribute to the perception of green and red hues? Are their peak sensitivities to light wavelength close or far apart?</li>
+</ul>
+</section>
+<section id="perceptual-systems-3" class="slide level2">
+<h2>Perceptual systems</h2>
+<ul>
 <li>How does receptive field diameter change from the center (fovea) to the periphery in the retina?</li>
 <li>What cranial nerve exits the eye and forms a distinctive letter-like pattern on the ventral surface of the brain?</li>
 <li>Center-surround receptive fields don’t facilitate detection of constant patterns, but do facilitate the detection of something else.</li>
+</ul>
+</section>
+<section id="perceptual-systems-4" class="slide level2">
+<h2>Perceptual systems</h2>
+<ul>
 <li>What sort of map describes the relationship between the retina and V1? What part of the retina has a larger area in V1 than one might expect?</li>
 </ul>
 </section>
@@ -309,10 +358,15 @@ Rick Gilmore
 <p>This talk was produced using <a href="https://quarto.org">Quarto</a>, using the <a href="https://posit.co/products/open-source/rstudio/">RStudio</a> Integrated Development Environment (IDE), version 2026.11.0.203.</p>
 <p>The source files are in R and R Markdown, then rendered to HTML using the <a href="https://revealjs.com">revealJS</a> framework. The HTML slides are hosted in a <a href="https://github.com/psu-psychology/psych-260-2026-fall">GitHub repo</a> and served by GitHub pages: <a href="https://psu-psychology.github.io/psych-260-2026-fall/" class="uri">https://psu-psychology.github.io/psych-260-2026-fall/</a></p>
 </section>
-<section id="references" class="slide level2">
+<section id="references" class="slide level2 smaller scrollable">
 <h2>References</h2>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-MrChristmasClips2011-qz" class="csl-entry" role="listitem">
+MrChristmasClips. (2011). <em>Scrooge - <span>Thank You Very Much</span></em>. You<span>T</span>ube. Retrieved from <a href="https://www.youtube.com/watch?v=Dkq7WZTzkLQ&amp;list=RDDkq7WZTzkLQ&amp;start_radio=1">https://www.youtube.com/watch?v=Dkq7WZTzkLQ&amp;list=RDDkq7WZTzkLQ&amp;start_radio=1</a>
+</div>
+</div>
 </section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">

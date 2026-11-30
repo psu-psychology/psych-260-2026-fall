@@ -319,19 +319,21 @@
 
 ### Fri, Dec 04
 
-*Cognition*
+*Memory I*
+
+- *Slides*:  | [html](slides/wk-14-2026-12-04-memory-I.qmd) |
 
 ## Week 15 {- #week-16}
 
 ### Mon, Dec 07 {-}
 
-*Memory I*
+*Memory II; Exam 3 results*
 
-- *Slides*:  | [html](slides/) |
+- *Slides*:  | [html](slides/wk-15-2026-12-07-memory-II.qmd) |
 
 ### Wed, Dec 09 {-}
 
-*Memory II; Exam 3 results*
+*The speed of thought*
 
 ### Fri, Dec 11
 

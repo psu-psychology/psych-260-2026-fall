@@ -5,9 +5,21 @@ format: revealjs
 
 # Preliminaries
 
+---
+
+::: {#fig-thank-you-very-much}
+
+<iframe width="1280" height="450" src="https://www.youtube.com/embed/Dkq7WZTzkLQ?si=2e7GDVr7nJHNqNya" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+@MrChristmasClips2011-qz
+:::
+
 ## Announcements
 
+- Slight tweak to schedule
 - Exam 4
+  - Wednesday, December 16, 2026, 4:40p - 6:30p, Business Building 007
+  - 40 questions + bonus
 - SEEQ scores now [live](https://seeq-student-client.k8s.psu.edu/)
 
 ## Today's topics
@@ -18,15 +30,15 @@ format: revealjs
 
 ## Motor system
 
-- What motor neuron fibers ennervate extrafusal vs. intrafusal muscle fibers?
+- What motor neuron fibers ennervate extrafusal and intrafusal muscle fibers?
 - What neurotransmitter do motor neurons release onto skeletal muscle fibers?
 - What does the myotatic stretch reflex do, and why is it important?
 
 ## Amygdala
 
 - Where is it located?
-- What diencephalon structure does it provide input to?
-- Is amygdala fMRI activity selective responsive to fear provoking stimuli?
+- What structure in the diencephalon does it provide input to?
+- Is amygdala fMRI activity selectively responsive to fear provoking stimuli?
 
 ## Neuroscience of emotion & stress
 
@@ -58,12 +70,15 @@ format: revealjs
 - What questions do interoceptive systems provide answers to?
 - What properties do cutaneous receptors in the skin provide information about?
 - What causes room-temperature foods to taste "spicy" and feel "hot"?
-- What is the relationship between speed, axon diameter, and myelination?
-- What is the relationship between receptive field size and sensory precision/acuity?
 
 ## Perceptual systems
 
+- What is the relationship between speed, axon diameter, and myelination?
+- What is the relationship between receptive field size and sensory precision/acuity?
 - What nuclei in the thalamus process somatosensory and visual information?
+
+## Perceptual systems
+
 - Which lobes of the brain provide homes to primary motor, somatosensory, visual, and auditory cortex?
 - What contribution to vision do the cornea and lens make?
 - What cones contribute to the perception of green and red hues? Are their peak sensitivities to light wavelength close or far apart?
@@ -73,6 +88,9 @@ format: revealjs
 - How does receptive field diameter change from the center (fovea) to the periphery in the retina?
 - What cranial nerve exits the eye and forms a distinctive letter-like pattern on the ventral surface of the brain?
 - Center-surround receptive fields don't facilitate detection of constant patterns, but do facilitate the detection of something else.
+
+## Perceptual systems
+
 - What sort of map describes the relationship between the retina and V1? What part of the retina has a larger area in V1 than one might expect?
 
 ## Synaptic communication

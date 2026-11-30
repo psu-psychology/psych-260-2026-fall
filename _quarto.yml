@@ -103,9 +103,11 @@ website:
             href: slides/wk-13-2026-11-20-action-II.qmd
           - text: "Wk 14 • Mon Nov 30"
             href: slides/wk-14-2026-11-30-exam-3-review.qmd
-      #     - text: "Wk 15 • Tue Dec 09"
-      #       href: slides/wk-15-2025-12-09-memory.qmd
-      #     - text: "Wk 15 • Thu Dec 11"
+          - text: "Wk 14 • Fri Dec 04"
+            href: slides/wk-14-2026-12-04-memory-I.qmd
+          - text: "Wk 15 • Mon Dec 07"
+            href: slides/wk-15-2026-12-07-memory-II.qmd
+      #     - text: "Wk 15 • Fri Dec 11"
       #       href: slides/wk-15-2025-12-11-cerebral-symphony.qmd
   repo-url: https://github.com/psu-psychology/psych-260-2026-fall
   repo-actions: [edit, issue]

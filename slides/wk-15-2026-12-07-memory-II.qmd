@@ -1,0 +1,243 @@
+---
+title: "Memory II"
+format: revealjs
+---
+
+# Prelude
+
+---
+
+{{< video https://www.youtube.com/watch?v=5mlllRdIfqw width="100%" height="70%" >}}
+
+-- @Timvitkuske2014-wy
+
+## Announcements
+
+- Exam 4
+  - Wednesday, December 16, 2026, 4:40p - 6:30p, Business Building 007
+  - 40 questions + bonus
+- SEEQ scores now [live](https://seeq-student-client.k8s.psu.edu/)
+
+## Today's topics
+
+- Disorders of memory
+
+# Disorders of memory
+
+---
+
+- Amnesia
+- Alzheimer's Disease
+
+## Amnesia
+
+- *Acquired* loss of memory
+- ≠ normal forgetting
+- Note: computers don't forget
+
+## Types
+
+- *Retrograde* ('backwards' in time)
+    + Damage to information acquired pre-injury
+    + Temporally graded
+- *Anterograde* ('forward' in time) 
+    + Damage to information acquired/experienced post-injury
+
+## Patient HM^[Henry G. Molaison was identified with his permission after his death in 2008.]
+
+:::: {.columns}
+::: {.column width=50%}
+- Intractable/untreatable epilepsy
+- Bilateral resection of medial temporal lobe (1953)
+- Epilepsy now treatable
+- But, memory impaired
+:::
+::: {.column width=50%}
+![](https://www.pbs.org/wgbh/nova/media/images/corkin-hm-memory-08.width-800.jpg)
+:::
+::::
+
+## Patient HM
+
+:::: {.columns}
+::: {.column width=50%}
+- [*Retrograde amnesia*](https://en.wikipedia.org/wiki/Retrograde_amnesia)^['backward' in time]
+    + Couldn’t remember 10 yrs before operation
+    + Distant past better than more recent
+:::
+::: {.column width=50%}
+![](https://www.pbs.org/wgbh/nova/media/images/corkin-hm-memory-08.width-800.jpg)
+:::
+::::
+
+## Patient HM
+
+:::: {.columns}
+::: {.column width=50%}
+- Severe, global [*anterograde amnesia*](https://en.wikipedia.org/wiki/Anterograde_amnesia)^['forward' in time]
+    + Impaired learning of new facts, events, people
+- But, skills (mirror learning) intact
+:::
+::: {.column width=50%}
+![](https://www.pbs.org/wgbh/nova/media/images/corkin-hm-memory-08.width-800.jpg)
+:::
+::::
+
+---
+
+{{< video https://www.youtube.com/embed/aw6JmZuLhfA width="100%" height="70%" >}}
+
+-- @Grafe2019-mk
+
+## HM
+
+
+
+---
+    
+>*Every day is alone in itself, whatever enjoyment I’ve had, and whatever sorrow I’ve had…Right now, I’m wondering, have I done or said anything amiss?  You see at this moment, everything looks clear to me, but what happened just before?  That’s what worries me.  It’s like waking from a dream.  I just don’t remember.*
+
+-- HM
+
+## Other causes of amnesia
+
+- Disease 
+    + Alzheimer’s, herpes virus
+- [Korsakoff’s syndrome](https://en.wikipedia.org/wiki/Korsakoff%27s_syndrome)
+    + Result of severe alcoholism
+    + Impairs medial thalamus & mammillary bodies
+- Brain injury
+
+## Patient NA
+
+- Fencing accident
+- Damage to medial thalamus
+- Anterograde + graded retrograde amnesia
+- Are thalamus & medial temporal region connected?
+
+---
+
+{{< video https://www.youtube.com/embed/1GfFopZSyj8 width="100%" height="70%" >}}
+
+-- @Anagnostaras2014-nr
+
+## Spared skills in amnesia
+
+- Skill-learning
+- Mirror-reading, writing
+- Short-term memory
+- “Cognitive” skills
+- Priming
+
+## What does amnesia tell us?
+
+- Long-term memory for facts & people (semantic), events (episodic) 
+  - ≠ Short-term memory
+  - ≠ Long-term memory for “skills”
+
+## Multiple types of memory
+
+![@squire_memory_2004](../include/img/squire-memory-systems.gif)
+
+## Alzheimer's Disease (AD)
+
+- Chronic, neurodegenerative disease affecting ~6.7 M Americans
+- Cognitive dysfunction (memory loss, language difficulties, planning, coordination)
+- Psychiatric symptoms and behavioral disturbances
+- Difficulties with daily living
+- [@burns_alzheimers_2009](http://doi.org/10.1136/bmj.b158)
+
+---
+
+![@burns_alzheimers_2009](../include/img/bmj-158-F1.large.jpg)
+
+## In the brain
+
+:::: {.columns}
+::: {.column width=50%}
+- Post-mortem exams show $\beta$ amyloid plaques and neurofibrillary tangles in hippocampus + other brain areas
+:::
+::: {.column width=50%}
+![](../include/img/20150331-mouse-brain.jpg)
+:::
+::::
+
+## AD Treatments
+    
+- Drugs that address amyloid $\beta$ don't work especially well
+- Acetylcholinesterase (AChE) *inhibitors* (e.g. Aricept)
+    - ACh a neuromodulator in the brain
+    - AChE inhibitors boost/prolong ACh levels
+    
+## AD Treatments
+
+- NMDA-R partial antagonists (e.g., Memantine)
+    - Slow/impede formation of disordered new memories to keep established ones intact?
+- Is AD the result of disordered immune response? [@Jevtic2017-jt]
+
+## Hippocampus
+
+:::: {.columns}
+::: {.column width=50%}
+- Dense in NMDA receptors
+- Linked to formation, storage, consolidation of long-term episodic or declarative memories
+- Thought to stores info for later transfer to cortex
+:::
+::: {.column width=50%}
+![Wikipedia](../include/img/hippocampus-seahorse.jpg)
+:::
+::::
+
+## Hippocampus
+
+:::: {.columns}
+::: {.column width=50%}
+- In non-human animals
+    - Similar architecture to humans
+        - More known about mechanisms for *spatial* than *non-spatial* memory
+    + [Place cells](https://en.wikipedia.org/wiki/Place_cell)
+    + [Grid cells](http://www.scholarpedia.org/article/Grid_cells)
+    + [Head-direction cells](http://www.scholarpedia.org/article/Head_direction_cells)
+:::
+::: {.column width=50%}
+![@Dickerson2010-qh Figure 2](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnpp.2009.126/MediaObjects/41386_2010_Article_BFnpp2009126_Fig2_HTML.jpg?as=webp)
+:::
+::::
+
+## Cerebral cortex
+
+Activated or deactivated during memory encoding...
+
+```{r, fig.cap="[@Dickerson2010-qh]"}
+knitr::include_graphics("https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnpp.2009.126/MediaObjects/41386_2010_Article_BFnpp2009126_Fig5_HTML.jpg?as=webp")
+```
+
+Deactivated in non-memory cognitive tasks but activated during memory retrieval.
+
+```{r, fig.cap="[@Dickerson2010-qh]"}
+knitr::include_graphics("https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fnpp.2009.126/MediaObjects/41386_2010_Article_BFnpp2009126_Fig6_HTML.jpg?as=webp")
+```
+
+## Alzheimer's Disease (AD)
+
+:::: {.columns}
+::: {.column width=40%}
+- AD numbers expected to increase everywhere over next 25+ years [@GBD-2019-Dementia-Forecasting-Collaborators2022-gp]
+- 80-100% in U.S.
+:::
+::: {.column width=60%}
+![@GBD-2019-Dementia-Forecasting-Collaborators2022-gp Figure 3. Percentage change between 2019 and 2050 in all-age number of individuals with dementia by country.](https://ars.els-cdn.com/content/image/1-s2.0-S2468266721002498-gr3_lrg.jpg)
+:::
+::::
+
+# Wrap-up
+
+## Main points
+
+## Next time
+
+- Frontiers in neuroscience
+- Exam 4 review
+- The Cerebral Symphony
+
+{{< include _about-refs.qmd >}}

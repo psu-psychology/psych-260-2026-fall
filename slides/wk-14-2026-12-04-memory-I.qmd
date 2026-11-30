@@ -1,0 +1,408 @@
+---
+title: "Memory"
+subtitle: 2025-12-09
+fig-align: "center"
+---
+
+# Prelude
+
+---
+
+{{< video https://www.youtube.com/watch?v=5mlllRdIfqw width="100%" height="70%" >}}
+
+-- @Timvitkuske2014-wy
+
+## Announcements
+
+- Exam 4
+  - Wednesday, December 16, 2026, 4:40p - 6:30p, Business Building 007
+  - 40 questions + bonus
+- SEEQ scores now [live](https://seeq-student-client.k8s.psu.edu/)
+
+## Today's topics
+
+- What is learning? What is memory?
+- Biological bases of memory
+
+# What is learning? What is memory?
+
+## What is learning?
+
+::: {.incremental}
+- Acquisition of new knowledge, skills, responses...
+- Change in existing knowledge, skills, responses...
+:::
+
+## Types of learning?
+
+:::: {.columns}
+::: {.column width=50%}
+- **Non-associative**
+    - Change in response to repeated encounters with same stimulus/event
+    - Habituation -> weaker response
+    - Sensitization -> stronger response
+:::
+::: {.column width=50%}
+![](../include/img/sensitization-habitution.png){fig-align="right" width="75%"}
+:::
+::::
+
+## Types of learning
+
+:::: {.columns}
+::: {.column width=60%}
+- **Associative**
+    - "Associates" or links two events/items with one another
+    - Classical conditioning
+      - Link event with physiological response
+    
+:::
+::: {.column width=40%}
+![](https://www.verywellmind.com/thmb/s4abq5cmOM8bSYVLdWgdtfUrsoM=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/2794861-classical-vs-operant-conditioning-5afc42a343a10300370da76f.png){fig-align="right"}
+:::
+::::
+
+## Types of learning
+
+:::: {.columns}
+::: {.column width=60%}
+- Operant/instrumental conditioning
+  - Link behaviors with external events (rewards/punishments)
+    
+:::
+::: {.column width=40%}
+![](https://www.verywellmind.com/thmb/s4abq5cmOM8bSYVLdWgdtfUrsoM=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/2794861-classical-vs-operant-conditioning-5afc42a343a10300370da76f.png){fig-align="right"}
+:::
+::::
+
+## Associative learning
+
+:::: {.columns}
+::: {.column width=50%}
+- Types
+  - Observational/imitative
+  
+:::
+::: {.column width=50%}
+![](../include/img/lola-ellie.jpeg){fig-align="right" width="70%"}
+:::
+::::
+
+## Associative learning
+
+:::: {.columns}
+::: {.column width=50%}
+- Types
+  - Sequence
+    - A, B, C, D, ...
+  - Episodic
+    - Mom's 85th
+  - Semantic
+    - Thanksgiving is a holiday celebrated in Canada and the U.S...
+  
+:::
+::: {.column width=50%}
+![](../include/img/moms-85th.jpeg){fig-align="right" width="70%"}
+:::
+::::
+
+# What is memory?
+
+## Memory capacity of the human brain?
+
+::: {.fragment}
+:::: {.columns}
+::: {.column width=40%}
+- 1e12 neurons
+- 1e3 synapses/neuron
+- 1e15 synapses or 1.25e14 bytes
+- 1e9 gigabyte, 1e12 terabyte, 1e15 petabyte
+:::
+::: {.column width=60%}
+>"Entirety of a human's lived experience could fit on a flash drive."
+
+-- @Reber2010-bu
+:::
+::::
+:::
+
+## Computer memory
+
+::: {.incremental}
+- Random Access Memory (RAM), short-duration storage
+- Hard-disk/flash drive storage, long-term duration
+- Addressable (location '010101')
+- {text, sounds, images, video, data} all in binary [0,1] format
+    - `00110000` == 48 (the number)
+    - `00110000` == '0' (the character zero)
+- Write once, read many times
+
+:::
+
+## Computers vs. brains
+
+::: {.incremental}
+- Computers have separate memory hardware
+    - *brains store info everywhere*
+- Computers have addressable memory
+    - *brain memory??*
+- Computer memory can be non-volatile
+    - *brain memories fade*
+- Computer memory is veridical
+    - *brain memories are 'reconstructions'*
+
+:::
+
+# Biological bases of memory
+
+## Types
+
+::: {.incremental}
+- *Short-term* vs. *long-term*
+    - *Working memory* ~ short-term information maintenance for guiding action
+- *Explicit* (declarative: semantic vs. episodic; 'knowing that') vs. *implicit* (procedural or 'knowing how')
+
+:::
+
+## Types
+
+::: {.incremental}
+- *Retrospective* (from the past) vs. *prospective* (to be remembered)
+- How tested or revealed? 
+  - *Recognition* vs.
+  - *Recall*:
+
+:::
+
+## A taxonomy
+
+![@squire_memory_2004](../include/img/squire-memory-systems.gif)
+
+## Mechanism(s)
+
+::: {.fragment}
+
+>The idea that memory is stored as enduring changes in the brain dates back at least to the time of Plato and Aristotle (circa 350 BCE), but its scientific articulation emerged in the 20th century when Richard Semon introduced the term **“engram” to describe the neural substrate for storing and recalling memories**. 
+
+-- @Josselyn2020-xr
+
+:::
+
+## Mechanism(s)
+
+>Essentially, Semon proposed that **an experience activates a population of neurons that undergo persistent chemical and/or physical changes to become an engram**. Subsequent reactivation of the engram by cues available at the time of the experience induces memory retrieval. 
+
+-- @Josselyn2020-xr
+
+## Neural substrates (engrams) consist of
+
+- Changes in *patterns of neural activity*
+- Changes in *connectivity*
+    + New synapses
+    + Altered synapses (strengthened or weakened)
+    
+
+## Donald Hebb
+
+:::: {.columns}
+::: {.column width=50%}
+- Canadian clinical neuropsychologist
+- Author of *The Organization of Behavior* [-@Hebb1949-se]
+:::
+::: {.column width=50%}
+![](https://iiif.library.ubc.ca/image/cdm.arphotos.1-0150362.0/full/800,/0/default.jpg?ma=3153600&lm=1707408032){width="60%" fig-align="right"}
+:::
+::::
+
+## Hebbian learning
+
+>"*When an axon of cell A is near enough to excite cell B and repeatedly or persistently takes part in firing it, some growth process or metabolic change takes place in one or both cells such that A’s efficacy, as on of the cells firing B, is increased.*" 
+
+-- @Hebb1949-se
+
+## Hebbian learning
+
+>"*Neurons that fire together wire together.*"
+
+-- @Lowel1992-lk
+
+## Hebbian learning is *associative*
+
+- Neuron A active & 
+- Neuron B active $\rightarrow$ 
+
+```{mermaid}
+flowchart LR
+  A --> B
+```
+
+::: {.fragment}
+
+- Strengthen link (synapse) between them
+
+```{mermaid}
+flowchart LR
+  A ==> B
+```
+
+:::
+
+## How synapses strengthen
+
+:::: {.columns}
+::: {.column width=50%}
+- [Long-term potentiation (LTP)](https://en.wikipedia.org/wiki/Long-term_potentiation)
+- Make more potent (stengthen) synapse based on recent co-activity
+- Change at synapse == physical basis of Hebbian learning
+:::
+::: {.column width=50%}
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/LTP_exemplar.jpg/800px-LTP_exemplar.jpg)
+:::
+::::
+
+## Hebbian learning mechanism
+
+:::: {.columns}
+::: {.column width=50%}
+![NMDA-R from @noauthor_undated-gp](http://pittmedneuro.com/img/glut1.jpg)
+:::
+::: {.column width=50%}
+- *N-methyl-D-aspartate* receptor (NMDA-R)
+- 'Coincidence' detector
+    + Sending cell has released NT
+    + Receiving cell is/has been recently active
+:::
+::::
+
+## NMDA-R
+
+:::: {.columns}
+::: {.column width=50%}
+![NMDA-R from @noauthor_undated-gp](http://pittmedneuro.com/img/glut1.jpg)
+:::
+::: {.column width=50%}
+- *Chemically*-gated
+    - Binds glutamate
+      - When nearby neuron releases
+    - Binds glycine (co-factor/co-agonist)
+    - So, *ligand-gated*
+:::
+::::
+
+## NMDA-R
+
+:::: {.columns}
+::: {.column width=50%}
+![NMDA-R from @noauthor_undated-gp](http://pittmedneuro.com/img/glut1.jpg)
+:::
+::: {.column width=50%}
+- *Voltage*-gated
+    + Receiving cell depolarizes (EPSP)
+    + $Zn^{++}$ or $Mg^{++}$ ion 'plug' repelled under depolarization
+    + $Na^+$ & $Ca^{++}$ influx; $K^+$ outflux
+:::
+::::
+
+---
+
+```{r, out.width="75%", fig.cap='https://i2.wp.com/www.gatewaypsychiatric.com/wp-content/uploads/2015/02/NMDA-Receptor-and-Depression.jpg?ssl=1'}
+knitr::include_graphics("https://i2.wp.com/www.gatewaypsychiatric.com/wp-content/uploads/2015/02/NMDA-Receptor-and-Depression.jpg?ssl=1")
+```
+
+## Schematic
+
+```{mermaid}
+flowchart LR
+  A -->|Glu| B
+```
+
+```{mermaid}
+flowchart LR
+  A -->|Glu| C[AMPA-R]
+  A -->|Glu| B[NMDA-R]
+  C --> |generates EPSP| B
+  B --> |Ca++ enters| D:::hidden
+  
+  %% Clickable links
+  click C "https://en.wikipedia.org/wiki/AMPA_receptor"
+  click B "https://en.wikipedia.org/wiki/NMDA_receptor"
+```
+
+::: {.incremental}
+- Ca++ entry strengthens synapse
+- Modulate existing AMPA-R; synthesize new AMPA-R 
+:::
+
+## NMDA-Rs & associative learning
+
+::: {.incremental}
+- Receptors associate (link)
+    + Concept A -> Concept B
+    + Neuron A -> Neuron B
+- I say Donald...you say...
+
+:::
+
+---
+
+:::: {.columns}
+::: {.column width=50%}
+![](https://ejunkieblog.com/wp-content/uploads/2019/06/23-jobs-donald-duck-has-tried_omd-feat-1-780x440-14405377491822828103.jpg)
+:::
+::: {.column width=50%}
+![Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg)
+:::
+::::
+
+## How does LTP (& Long-term depression or LTD) work?
+
+- Synapses can also be weakened via long-term depression (LTD)
+- NMDA receptor one molecular mechanism for implementing LTP, LTD & spike-timing-dependent plasticity
+- Ca++ entry triggers biochemical cascade
+
+## How does LTP (& Long-term depression or LTD) work?
+
+- Existing (AMPA) glutamate receptors made to stay open longer
+- New AMPA glutamate receptors synthesized, inserted into postsynaptic membrane
+- Change in quantity of glutamate released presynaptically
+
+## NMDA-R clinical significance
+
+::: {.incremental}
+
+- *Memantine* 
+  - Alzheimer's Disease treatment
+  - NMDA-R antagonist
+- *Phencylidine* (PCP)
+  - Dissociative anesthetic, may induce hallucinations
+  - Glutamate hypothesis of schizophrenia
+  - NMDA-R antgonist  
+:::
+
+## NMDA-R clinical significance
+
+- *Ketamine*
+  - anesthesia, sedation, pain relief
+  - short-term, fast acting relief for depression
+  - NMDA-R antagonist
+- *Ethanol* also influences [@Ron2011-dh]
+
+# Wrap-up
+
+## Main points
+
+- Learning and memory involve changes in neural firing, circuitry
+    - And probably molecular changes inside neurons
+- Hebbian learning a type of associative learning
+
+## Main points
+
+- NMDA-R is coincidence detector
+    + Molecular basis of one form of long-term potentiation (LTP)
+- Unlike computers, brains store different types of information stored in different brain systems
+
+## Next time
+
+- Memory II
+
+{{< include _about-refs.qmd >}}
