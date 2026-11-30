@@ -8,16 +8,82 @@ format: revealjs
 ## Announcements
 
 - Exam 4
-- SEEQ scores
+- SEEQ scores now [live](https://seeq-student-client.k8s.psu.edu/)
 
 ## Today's topics
 
-- Quiz 4 results
 - Exam 3 review
 
-# Quiz 4 results
-
 # Exam 3 review
+
+## Motor system
+
+- What motor neuron fibers ennervate extrafusal vs. intrafusal muscle fibers?
+- What neurotransmitter do motor neurons release onto skeletal muscle fibers?
+- What does the myotatic stretch reflex do, and why is it important?
+
+## Amygdala
+
+- Where is it located?
+- What diencephalon structure does it provide input to?
+- Is amygdala fMRI activity selective responsive to fear provoking stimuli?
+
+## Neuroscience of emotion & stress
+
+- Do human and non-human animals share behaviors and physiological responses to some emotion-provoking events?
+- What is a key difference between sources of stress that have minimal negative effect and those that have long-term negative consequences?
+- What memory-related forebrain structure has receptors for cortisol?
+
+## Neuroscience of emotion & stress
+
+- What happens to cortisol levels in response to a short-term stressor, e.g., you take the stairs rather than ride the elevator?
+- Electrical stimulation of the ventral tegmental area (VTA) and the axons connecting it to the nucleus accumbens change behavior in what way?
+- What are the components of the brain's reward system?
+
+## Sleep & circadian rhythms
+
+- What hormone(s) have cyclical daily (circadian) patterns?
+- How does sleep duration change across the lifespan?
+- What are some consequences of sleep deprivation?
+- What is polysomnography used to measure?
+- How do EEG patterns change during sleep?
+
+## Sleep & circadian rhythms
+
+- What happens to some descending motor axon fibers during REM sleep?
+- What nucleus in the hypothalamus gets retinal input and thereby synchronizes circadian rhythms with the local day/light cycle?
+
+## Perceptual systems
+
+- What questions do interoceptive systems provide answers to?
+- What properties do cutaneous receptors in the skin provide information about?
+- What causes room-temperature foods to taste "spicy" and feel "hot"?
+- What is the relationship between speed, axon diameter, and myelination?
+- What is the relationship between receptive field size and sensory precision/acuity?
+
+## Perceptual systems
+
+- What nuclei in the thalamus process somatosensory and visual information?
+- Which lobes of the brain provide homes to primary motor, somatosensory, visual, and auditory cortex?
+- What contribution to vision do the cornea and lens make?
+- What cones contribute to the perception of green and red hues? Are their peak sensitivities to light wavelength close or far apart?
+
+## Perceptual systems
+
+- How does receptive field diameter change from the center (fovea) to the periphery in the retina?
+- What cranial nerve exits the eye and forms a distinctive letter-like pattern on the ventral surface of the brain?
+- Center-surround receptive fields don't facilitate detection of constant patterns, but do facilitate the detection of something else.
+- What sort of map describes the relationship between the retina and V1? What part of the retina has a larger area in V1 than one might expect?
+
+## Synaptic communication
+
+- What event(s) occur that lead to the release of neurotransmitter from the presynaptic terminal?
+
+
+## Neuroanatomy
+
+- Identify the lateral, third, and fourth ventricles.
+
 
 # Wrap-up
 

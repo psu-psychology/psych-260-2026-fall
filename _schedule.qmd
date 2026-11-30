@@ -310,6 +310,7 @@
 
 *Exam 3 review*
 
+- *Slides*:  | [html](slides/wk-14-2026-11-30-exam-3-review.qmd)
 <!-- Honors students presentation -->
 
 ### Wed, Dec 02 {-}

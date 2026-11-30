@@ -11,11 +11,11 @@ project:
 
 website:
   title: "PSYCH 260.001"
-  # announcement:
-  #   content: "Exam 2 is on Wednesday, October 21."
-  #   position: below-navbar
-  #   icon: info-circle
-  #   dismissable: true
+  announcement:
+    content: "Student course ratings are [online now](https://seeq-student-client.k8s.psu.edu/)."
+    position: below-navbar
+    icon: info-circle
+    dismissable: true
   sidebar:
     collapse-level: 1
     style: "docked"
@@ -101,6 +101,8 @@ website:
             href: slides/wk-13-2026-11-18-action-I.qmd
           - text: "Wk 13 • Fri Nov 20"
             href: slides/wk-13-2026-11-20-action-II.qmd
+          - text: "Wk 14 • Mon Nov 30"
+            href: slides/wk-14-2026-11-30-exam-3-review.qmd
       #     - text: "Wk 15 • Tue Dec 09"
       #       href: slides/wk-15-2025-12-09-memory.qmd
       #     - text: "Wk 15 • Thu Dec 11"
