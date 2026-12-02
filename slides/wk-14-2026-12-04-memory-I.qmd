@@ -1,7 +1,6 @@
 ---
 title: "Memory"
-subtitle: 2025-12-09
-fig-align: "center"
+format: revealjs
 ---
 
 # Prelude
@@ -21,8 +20,38 @@ fig-align: "center"
 
 ## Today's topics
 
+- Quiz 4 scores
 - What is learning? What is memory?
 - Biological bases of memory
+
+# Quiz 4 scores
+
+---
+
+```{r}
+#| label: fig-hist-quiz-04
+#| fig-cap: "Histogram of Quiz 4 scores. Teal bars indicate passing scores (70%+)."
+
+# Code fragment for plotting histogram for quiz and exam scores
+# based on Canvas export file
+
+library(ggplot2)
+library(dplyr)
+
+fn <- "../private/quizzes/quiz-04/Reports/Canvas Report - Exam 23775 - Section 001.csv"
+n_poss <- 10 # Quiz
+
+readr::read_csv(fn, show_col_types = FALSE) |>
+  select(FA26_QUIZ_4) |>
+  mutate(passing = FA26_QUIZ_4 >= .7*n_poss) |>
+  ggplot() +
+  aes(x = FA26_QUIZ_4, fill = passing) +
+  geom_bar() +
+  theme_minimal() +
+  theme(legend.position = "none") +
+  xlab("")
+```
+
 
 # What is learning? What is memory?
 
@@ -148,10 +177,13 @@ fig-align: "center"
     - *brain memory??*
 - Computer memory can be non-volatile
     - *brain memories fade*
-- Computer memory is veridical
-    - *brain memories are 'reconstructions'*
-
 :::
+
+## Computers vs. brains
+
+- Storage to and recall from computer memory is veridical^[Under most circumstances.]
+    - What goes in == what comes out
+    - *recall from brain memories are 'reconstructions'*
 
 # Biological bases of memory
 
@@ -194,7 +226,7 @@ fig-align: "center"
 
 -- @Josselyn2020-xr
 
-## Neural substrates (engrams) consist of
+## Neural substrates of memory (engrams) consist of
 
 - Changes in *patterns of neural activity*
 - Changes in *connectivity*
@@ -256,7 +288,7 @@ flowchart LR
 - Change at synapse == physical basis of Hebbian learning
 :::
 ::: {.column width=50%}
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/LTP_exemplar.jpg/800px-LTP_exemplar.jpg)
+![Wikipedia^[By Synaptidude at English Wikipedia - This image created by Synaptidude 23:45, 15 August 2005 (UTC) , assembled in CorelDraw!, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/886855]](https://upload.wikimedia.org/wikipedia/commons/b/b9/LTP_exemplar.jpg)
 :::
 ::::
 
@@ -305,9 +337,7 @@ flowchart LR
 
 ---
 
-```{r, out.width="75%", fig.cap='https://i2.wp.com/www.gatewaypsychiatric.com/wp-content/uploads/2015/02/NMDA-Receptor-and-Depression.jpg?ssl=1'}
-knitr::include_graphics("https://i2.wp.com/www.gatewaypsychiatric.com/wp-content/uploads/2015/02/NMDA-Receptor-and-Depression.jpg?ssl=1")
-```
+![https://i2.wp.com/www.gatewaypsychiatric.com](https://i2.wp.com/www.gatewaypsychiatric.com/wp-content/uploads/2015/02/NMDA-Receptor-and-Depression.jpg?ssl=1)
 
 ## Schematic
 
@@ -376,7 +406,7 @@ flowchart LR
 - *Phencylidine* (PCP)
   - Dissociative anesthetic, may induce hallucinations
   - Glutamate hypothesis of schizophrenia
-  - NMDA-R antgonist  
+  - NMDA-R antagonist  
 :::
 
 ## NMDA-R clinical significance
@@ -391,6 +421,7 @@ flowchart LR
 
 ## Main points
 
+- Human memory unlike computer memory
 - Learning and memory involve changes in neural firing, circuitry
     - And probably molecular changes inside neurons
 - Hebbian learning a type of associative learning
@@ -399,7 +430,7 @@ flowchart LR
 
 - NMDA-R is coincidence detector
     + Molecular basis of one form of long-term potentiation (LTP)
-- Unlike computers, brains store different types of information stored in different brain systems
+    - NMDA-R implicated in multiple psychiatric conditions
 
 ## Next time
 

@@ -236,8 +236,6 @@ knitr::include_graphics("https://media.springernature.com/full/springer-static/i
 
 ## Next time
 
-- Frontiers in neuroscience
-- Exam 4 review
-- The Cerebral Symphony
+- The speed of thought
 
 {{< include _about-refs.qmd >}}
