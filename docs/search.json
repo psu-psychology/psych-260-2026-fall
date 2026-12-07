@@ -202,7 +202,7 @@
     "href": "slides/wk-15-2026-12-07-memory-II.html#hippocampus-1",
     "title": "Memory II",
     "section": "Hippocampus",
-    "text": "Hippocampus\n\n\n\nIn non-human animals\n\nSimilar architecture to humans\n\nMore known about mechanisms for spatial than non-spatial memory\n\nPlace cells\nGrid cells\nHead-direction cells\n\n\n\n\n\n\nDickerson & Eichenbaum (2010) Figure 2",
+    "text": "Hippocampus\n\n\n\nIn non-human animals\n\nSimilar architecture to humans\n\n\n\n\n\n\nDickerson & Eichenbaum (2010) Figure 2",
     "crumbs": [
       "Slides",
       "Wk 15 • Mon Dec 07"
@@ -213,7 +213,7 @@
     "href": "slides/wk-15-2026-12-07-memory-II.html#cerebral-cortex",
     "title": "Memory II",
     "section": "Cerebral cortex",
-    "text": "Cerebral cortex\nActivated or deactivated during memory encoding…\n\n\n\n\n\n(Dickerson & Eichenbaum, 2010)\n\n\n\n\nDeactivated in non-memory cognitive tasks but activated during memory retrieval.\n\n\n\n\n\n(Dickerson & Eichenbaum, 2010)",
+    "text": "Cerebral cortex\n\n\n\nActivated or deactivated during memory encoding…\n\n\n\n\n\nDickerson & Eichenbaum (2010) Figure 54",
     "crumbs": [
       "Slides",
       "Wk 15 • Mon Dec 07"
@@ -235,7 +235,7 @@
     "href": "slides/wk-15-2026-12-07-memory-II.html#main-points",
     "title": "Memory II",
     "section": "Main points",
-    "text": "Main points",
+    "text": "Main points\n\nDisorders of long-term, episodic memory typically involve damage to the hippocampus or systems it project to\nSpared vs. impaired memories in amnesia support functional specialization of memory types\nAlzheimer’s Disease (and other forms of dementia) are huge public health challenges\n\nCurrent treatments not especially effective",
     "crumbs": [
       "Slides",
       "Wk 15 • Mon Dec 07"
@@ -279,7 +279,7 @@
     "href": "slides/wk-15-2026-12-07-memory-II.html#footnotes",
     "title": "Memory II",
     "section": "Footnotes",
-    "text": "Footnotes\n\n\nHenry G. Molaison was identified with his permission after his death in 2008.\n‘backward’ in time\n‘forward’ in time",
+    "text": "Footnotes\n\n\nHenry G. Molaison was identified with his permission after his death in 2008.\n‘backward’ in time\n‘forward’ in time\n“Functional MRI of a group of young human subjects during the encoding of novel pictures that are subsequently recalled, showing cortical regions involved in the large-scale episodic memory network and related areas. Red/yellow regions are activated (including ventrolateral prefrontal cortex (top image, arrow) and medial temporal cortex (bottom image, long arrow)) during the encoding of new pictures of objects, whereas blue regions are deactivated (including posterior cingulate/precuneus (bottom image, short arrow) below baseline.”\n“Cortical areas of the ‘default mode’ network, which is a set of brain regions that are deactivated below baseline level during the performance of most types of tasks (top, including inferolateral parietal (1), posterior cingulate/precuneus (2), dorsolateral prefrontal (3), medial prefrontal (4), medial temporal (5), and rostrolateral temporal (6)). These same regions are activated above baseline during the retrieval of autobiographical memories (a) and during the envisioning of specific potential future events (b).”",
     "crumbs": [
       "Slides",
       "Wk 15 • Mon Dec 07"
@@ -11958,6 +11958,39 @@
     "href": "private/gradebook/gradebook.html#clean",
     "title": "gradebook",
     "section": "Clean",
-    "text": "Clean\n\n\nCode\nn_poss &lt;- 3*40 + 3*10\ngrades |&gt;\n  mutate(passing = total_pts &gt;= .7*n_poss) |&gt;\n\n  ggplot() +\n  aes(x = total_pts, fill = passing) +\n  geom_histogram(binwidth = 1) +\n  geom_vline(xintercept = 150*.9, color = \"blue\") +\n  geom_vline(xintercept = 150*.8, color = \"black\") +\n  theme_minimal() +\n  theme(legend.position = \"none\") +\n  xlab(\"\")\n\nggsave(\"all-grades.png\")\n\n\nSaving 7 x 5 in image\n\n\n\n\n\n\n\n\nFigure 1"
+    "text": "Clean\n\n\nCode\nn_poss &lt;- 3*40 + 3*10\ngrades |&gt;\n  mutate(passing = total_pts &gt;= .7*n_poss) |&gt;\n  mutate(approx_grade = cut(\n    total_pts,\n    breaks = c(-Inf, .7*n_poss, .8*n_poss, .9*n_poss, Inf),\n    labels = c(\"Not passing\", \"C range\", \"B range\", \"A range\"),\n    ordered_result = TRUE\n  )) |&gt;\n\n  ggplot() +\n  aes(x = total_pts, fill = approx_grade) +\n  geom_histogram(binwidth = 1) +\n  # geom_vline(xintercept = 150*.9, color = \"blue\") +\n  # geom_vline(xintercept = 150*.8, color = \"black\") +\n  theme_minimal() +\n  theme(legend.position = \"bottom\",\n        legend.title = element_blank()) +\n  xlab(\"\")\n\nggsave(\"all-grades.png\")\n\n\nSaving 7 x 5 in image\n\n\n\n\n\n\n\n\nFigure 1"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-memory-II.html#main-types",
+    "href": "slides/wk-15-2026-12-07-memory-II.html#main-types",
+    "title": "Memory II",
+    "section": "Main types",
+    "text": "Main types\n\nAmnesia\nAlzheimer’s Disease",
+    "crumbs": [
+      "Slides",
+      "Wk 15 • Mon Dec 07"
+    ]
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-memory-II.html#hippocampus-2",
+    "href": "slides/wk-15-2026-12-07-memory-II.html#hippocampus-2",
+    "title": "Memory II",
+    "section": "Hippocampus",
+    "text": "Hippocampus\n\n\n\n\nMore known about mechanisms for spatial than non-spatial memory\n\nPlace cells\nGrid cells\nHead-direction cells\n\n\n\n\n\n\n\nDickerson & Eichenbaum (2010) Figure 2",
+    "crumbs": [
+      "Slides",
+      "Wk 15 • Mon Dec 07"
+    ]
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-07-memory-II.html#cerebral-cortex-1",
+    "href": "slides/wk-15-2026-12-07-memory-II.html#cerebral-cortex-1",
+    "title": "Memory II",
+    "section": "Cerebral cortex",
+    "text": "Cerebral cortex\n\n\n\nDeactivated in non-memory cognitive tasks but activated during memory retrieval.\n\n\n\n\n\nDickerson & Eichenbaum (2010) Figure 65",
+    "crumbs": [
+      "Slides",
+      "Wk 15 • Mon Dec 07"
+    ]
   }
 ]
