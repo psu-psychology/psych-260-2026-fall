@@ -327,13 +327,13 @@
 
 ### Mon, Dec 07 {-}
 
-*Memory II; Exam 3 results*
+*Memory II*
 
 - *Slides*:  | [html](slides/wk-15-2026-12-07-memory-II.qmd) |
 
 ### Wed, Dec 09 {-}
 
-*The speed of thought*
+*Exam 3 results*
 
 ### Fri, Dec 11
 
