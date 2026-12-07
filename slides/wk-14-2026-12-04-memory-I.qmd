@@ -360,7 +360,7 @@ flowchart LR
 
 ::: {.incremental}
 - Ca++ entry strengthens synapse
-- Modulate existing AMPA-R; synthesize new AMPA-R 
+- Modulate existing AMPA-R (short-term); synthesize new AMPA-R (long-term) 
 :::
 
 ## NMDA-Rs & associative learning
@@ -434,6 +434,6 @@ flowchart LR
 
 ## Next time
 
-- Memory II
+- [Memory II](wk-15-2026-12-07-memory-II.qmd)
 
 {{< include _about-refs.qmd >}}

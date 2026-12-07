@@ -15,7 +15,7 @@
     "href": "slides/wk-15-2026-12-07-memory-II.html#todays-topics",
     "title": "Memory II",
     "section": "Today’s topics",
-    "text": "Today’s topics\n\nDisorders of memory",
+    "text": "Today’s topics\n\nWrap up on the biology of memory\nDisorders of memory",
     "crumbs": [
       "Slides",
       "Wk 15 • Mon Dec 07"
@@ -246,7 +246,7 @@
     "href": "slides/wk-15-2026-12-07-memory-II.html#next-time",
     "title": "Memory II",
     "section": "Next time",
-    "text": "Next time\n\nFrontiers in neuroscience\nExam 4 review\nThe Cerebral Symphony",
+    "text": "Next time\n\nThe speed of thought",
     "crumbs": [
       "Slides",
       "Wk 15 • Mon Dec 07"
@@ -11776,7 +11776,7 @@
     "href": "slides/wk-14-2026-12-04-memory-I.html#schematic",
     "title": "Memory",
     "section": "Schematic",
-    "text": "Schematic\n\n\n\n\n\nflowchart LR\n  A --&gt;|Glu| B\n\n\n\n\n\n\n\n\n\n\n\nflowchart LR\n  A --&gt;|Glu| C[AMPA-R]\n  A --&gt;|Glu| B[NMDA-R]\n  C --&gt; |generates EPSP| B\n  B --&gt; |Ca++ enters| D:::hidden\n  \n  %% Clickable links\n  click C \"https://en.wikipedia.org/wiki/AMPA_receptor\"\n  click B \"https://en.wikipedia.org/wiki/NMDA_receptor\"\n\n\n\n\n\n\n\nCa++ entry strengthens synapse\nModulate existing AMPA-R; synthesize new AMPA-R",
+    "text": "Schematic\n\n\n\n\n\nflowchart LR\n  A --&gt;|Glu| B\n\n\n\n\n\n\n\n\n\n\n\nflowchart LR\n  A --&gt;|Glu| C[AMPA-R]\n  A --&gt;|Glu| B[NMDA-R]\n  C --&gt; |generates EPSP| B\n  B --&gt; |Ca++ enters| D:::hidden\n  \n  %% Clickable links\n  click C \"https://en.wikipedia.org/wiki/AMPA_receptor\"\n  click B \"https://en.wikipedia.org/wiki/NMDA_receptor\"\n\n\n\n\n\n\n\nCa++ entry strengthens synapse\nModulate existing AMPA-R (short-term); synthesize new AMPA-R (long-term)",
     "crumbs": [
       "Slides",
       "Wk 14 • Fri Dec 04"

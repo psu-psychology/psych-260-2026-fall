@@ -3,13 +3,7 @@ title: "Memory II"
 format: revealjs
 ---
 
-# Prelude
-
----
-
-{{< video https://www.youtube.com/watch?v=5mlllRdIfqw width="100%" height="70%" >}}
-
--- @Timvitkuske2014-wy
+# Preliminaries
 
 ## Announcements
 
@@ -20,6 +14,7 @@ format: revealjs
 
 ## Today's topics
 
+- Wrap up on the [biology of memory](wk-14-2026-12-04-memory-I.qmd#how-synapses-strengthen)
 - Disorders of memory
 
 # Disorders of memory
