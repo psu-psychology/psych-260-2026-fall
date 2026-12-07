@@ -31,7 +31,7 @@ format: revealjs
 library(ggplot2)
 library(dplyr)
 
-fn <- "../private/exams/exam-03/Canvas Report - Exam 23795 - Section 001.csv"
+fn <- "../private/exams/exam-03/Reports/Canvas Report - Exam 23795 - Section 001.csv"
 n_poss <- 40 # Quiz
 
 readr::read_csv(fn, show_col_types = FALSE) |>
@@ -44,6 +44,10 @@ readr::read_csv(fn, show_col_types = FALSE) |>
   theme(legend.position = "none") +
   xlab("")
 ```
+
+---
+
+![Score summary as of 2026-12-07. Scores between the black and blue bars are in the B range. Scores above the blue bar are in the A range. ](../private/gradebook/all-grades.png){#fig-histogram-total-pts width="75%"}
 
 # Disorders of memory
 
