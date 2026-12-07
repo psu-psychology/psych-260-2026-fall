@@ -47,7 +47,7 @@ readr::read_csv(fn, show_col_types = FALSE) |>
 
 ---
 
-![Score summary as of 2026-12-07.](../private/gradebook/all-grades.png){#fig-histogram-total-pts width="75%"}
+![Score summary as of 2026-12-07.](../include/fig/all-grades.png){#fig-histogram-total-pts width="75%"}
 
 # Disorders of memory
 
