@@ -14,8 +14,36 @@ format: revealjs
 
 ## Today's topics
 
+- Exam 3 scores
 - Wrap up on the [biology of memory](wk-14-2026-12-04-memory-I.qmd#how-synapses-strengthen)
 - Disorders of memory
+
+# Exam 3 scores
+
+---
+
+```{r}
+#| label: fig-exam-03-histogram
+#| fig-cap: "Histogram of scores on Exam 03. Scores in teal are passing."
+# Code fragment for plotting histogram for quiz and exam scores
+# based on Canvas export file
+
+library(ggplot2)
+library(dplyr)
+
+fn <- "../private/exams/exam-03/Canvas Report - Exam 23795 - Section 001.csv"
+n_poss <- 40 # Quiz
+
+readr::read_csv(fn, show_col_types = FALSE) |>
+  select(FA26_EXAM_3) |>
+  mutate(passing = FA26_EXAM_3 >= .7*n_poss) |>
+  ggplot() +
+  aes(x = FA26_EXAM_3, fill = passing) +
+  geom_bar() +
+  theme_minimal() +
+  theme(legend.position = "none") +
+  xlab("")
+```
 
 # Disorders of memory
 
