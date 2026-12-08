@@ -9,9 +9,9 @@ title: "Evaluation"
 <!-- Point-based grading scheme: https://tuftsedtech.screenstepslive.com/s/18992/m/73355/l/1027932-how-do-i-display-total-points-in-the-total-grade-column -->
 <!-- Dropping lowest grades: https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-create-rules-for-an-assignment-group/ta-p/848 -->
 
-::: {.callout-warning}
-This page is under construction.
-:::
+<!-- ::: {.callout-warning} -->
+<!-- This page is under construction. -->
+<!-- ::: -->
 
 ## Elements {- #eval-components}
 

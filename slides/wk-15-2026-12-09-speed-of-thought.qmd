@@ -1,6 +1,8 @@
 ---
-title: "Memory"
+title: "Speed of thought lab"
 format: revealjs
+params:
+  test_data: true
 ---
 
 # Preliminaries
@@ -11,6 +13,7 @@ format: revealjs
   - Wednesday, December 16, 2026, 4:40p - 6:30p, Business Building 007
   - 40 questions + bonus
 - SEEQ scores now [live](https://seeq-student-client.k8s.psu.edu/)
+- Exam 3 answers
 
 ## Today's topics
 
@@ -79,7 +82,9 @@ Between 40 and 60  m/s.
 - Data file with [reaction times](https://docs.google.com/spreadsheets/d/1sBrpydDfBbdy2JsRif9xy6SbJM1wsDCj1y0VayjpeC8/edit?gid=1466707460#gid=1466707460) 
     + trial {1...n}, condition {ankle, shoulder}, time (s)
 
-## Results
+# Results
+
+## Setup
 
 ```{r set-up-r}
 # Load R packages
@@ -94,15 +99,23 @@ suppressPackageStartupMessages(library("ggplot2"))
 - CSV = "comma-separated value"
 
 ```{r}
+#| echo: true
 ss <- "https://docs.google.com/spreadsheets/d/1sBrpydDfBbdy2JsRif9xy6SbJM1wsDCj1y0VayjpeC8/edit?gid=1466707460#gid=1466707460"
 
-distance_all <- googlesheets4::read_sheet(ss, sheet = "distance")
-time <- googlesheets4::read_sheet(ss, sheet = "time")
+if (params$test_data) {
+  distance_all <- readr::read_csv("../include/csv/distance-test.csv")
+  time <- readr::read_csv("../include/csv/time-test.csv")
+} else {
+  distance_all <- googlesheets4::read_sheet(ss, sheet = "distance")
+  time <- googlesheets4::read_sheet(ss, sheet = "time")
+}
+
 ```
 
 ## Tidy data
 
 ```{r}
+#| echo: true
 distance <- distance_all |>
   dplyr::select(participant.id, ankleshoulder) |>
   dplyr::filter(!is.na(ankleshoulder))
@@ -111,6 +124,7 @@ distance <- distance_all |>
 ## Measuring distance
 
 ```{r load-distance}
+#| echo: true
 dist.hist <- ggplot(data = distance, aes(x=ankleshoulder)) +
   geom_histogram(bins = 5) +
   xlab("Ankle/Shoulder Distance (cm)")
@@ -203,17 +217,28 @@ speed.plot
 
 - We tested the mean speed of neural propagation in a sample of $n$=`r dim(distance)[1]` college-age adults.
 - The mean speed of neural propagation over `r max(time.diff$trial)` trials was `r with(time.diff, summary(speed))['Mean']` m/s with a range of [`r with(time.diff, summary(speed))['Min.']`, `r with(time.diff, summary(speed))['Max.']`] m/s. However, the median was `r with(time.diff, summary(speed))['Median']` m/s.
-- This value is *not* in the range we predicted. It is slower by a factor of 2-3.
-- These findings **are not** generally in accord with values we would expect from the literature.
+- This value is/is not in the range we predicted. It is slower by a factor of 2-3.
+- These findings are/are not generally in accord with values we would expect from the literature.
+
+## Discussion
+
+- How fast is fast?
+  - <https://share.google/aimode/cPKT0F6cqJlWebE7v>
+- If a fast visual RT is 200 ms, then how far has the signal traveled?
+  - $d=s*t$, So, @ 40-60 m/s * 0.2 s = 8-12 m.
+  - It's not 8-12 m from your eye to brain and from your brain to your fingers...
+  - Where does the signal go?
 
 ## Limitations
 
-- Small sample size of participants.
-- Timing was done by hand.
-- Inexperienced group of participants. There was only 1 warm-up trial.
-- Only did one ankle-shoulder measurement.
-- Stopwatch had beep, could have alerted participants to coming squeeze.
-- The reaction time of the person timing may have played a larger role because of the smaller number of participants.
+<!-- - Small sample size of participants. -->
+<!-- - Timing was done by hand. -->
+<!-- - Inexperienced group of participants. There was only 1 warm-up trial. -->
+<!-- - Only did one ankle-shoulder measurement. -->
+
+## Limitations
+
+<!-- - The reaction time of the person timing may have played a larger role because of the smaller number of participants. -->
 
 ## How to replicate/extend/modify
 
@@ -222,23 +247,8 @@ speed.plot
 
 # Wrap-up
 
-## Main points
-
-- Learning and memory involve changes in neural firing, circuitry
-    - And probably molecular changes inside neurons
-- Hebbian learning a type of associative learning
-
-## Main points
-
-- NMDA-R is coincidence detector
-    + Molecular basis of one form of long-term potentiation (LTP)
-- Unlike computers, brains store different types of information stored in different brain systems
-
 ## Next time
 
-## Next time
-
-- Frontiers in neuroscience
 - Exam 4 review
 - The Cerebral Symphony
 

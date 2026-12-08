@@ -1,0 +1,379 @@
+---
+title: "Exam 03"
+subtitle: "Answer key"
+format: revealjs
+---
+
+
+# A. Main (40 points)
+
+---
+
+1)	Skeletal muscles are enervated by two motor fibers: The ____ motor neuron contracts extrafusal (force-producing) fibers and the ____ motor neuron contracts intrafusal fibers that contain the stretch receptor.
+
+- A. myelinated; unmyelinated.
+- **B. alpha; gamma.**
+- C. Ia afferent; somatosensory.
+- D. beta; alpha.
+
+---
+
+2)	The ____ is forebrain nucleus that means “almond” in Greek. It is found deep within the ____ lobe.
+
+- **A. amygdala; temporal**
+- B. Hippocampus; temporal
+- C. Thalamus; occipital
+- D. Basal ganglia; frontal
+
+---
+
+3)	The amygdala provides major input to this region of the diencephalon, an area that itself controls the endocrine and autonomic nervous systems.
+
+- A. hippocampus
+- **B. hypothalamus**
+- C. thalamus
+- D. pineal gland
+
+---
+
+4)	According to fMRI evidence, the amygdala selectively responds to fear-provoking stimuli and to fearful internal states, but not to other affective stimuli.
+
+- **A. False**
+- B. True
+
+---
+
+5)	An important distinction between events that are stressors concerns whether ____.
+
+- **A. they are short-duration (acute) or persistent (chronic)**
+- B. they evoke sympathetic or parasympathetic nervous system activity
+- C. they evoke endocrine responses (e.g., cortisol release) or not
+- D. they activate the hypothalamus or just the thalamus
+
+---
+
+6)	Brain circuits that control some behaviors and physiological responses associated with different emotions appear similar in humans and non-human animals.
+
+- **A. True.**
+- B. False.
+
+---
+
+7)	Which of the following structures releases cortisol into the bloodstream? 
+
+- A. Hypothalamus.
+- B. Anterior pituitary. 
+- C. Posterior pituitary.
+- **D. Adrenal cortex.**
+
+---
+
+8)	The neurotransmitter __________ is released by motor neurons onto muscle fibers in the PNS:
+
+- A. Glutamate
+- B. Dopamine
+- **C. Acetylcholine**
+- D. Melatonin
+
+---
+
+9)	Both ____ and ____ are hormones with circadian (daily) release patterns.   
+
+- A. norepinephrine; dopamine
+- B. arginine vasopressin; melatonin
+- C. oxytocin; cortisol
+- **D. cortisol; melatonin**
+
+---
+
+10)	Which of the following are not examples of questions that interoceptive sensory systems provide information about?
+
+- **A. Where is that tiger moving and how fast?**
+- B. Am I hot or cold?
+- C. Am I hungry or thirsty?
+- D. Am I tired or full of energy?
+
+---
+
+11)	Which of the following events must occur for neurotransmitter to be released from an axon’s presynaptic terminal?
+
+- A. Voltage-gated K+ channels must open to permit K+ to enter the cell.
+- **B. Voltage-gated Ca++ channels must open to permit Ca++ to enter the cell.**
+- C. Neurotransmitters must diffuse through the cytoplasm to the presynaptic membrane.
+- D. None of the above.
+
+---
+
+12)	The ____ is a memory-related structure with receptors for cortisol. This partially explains why chronic stress can ____ memory.
+
+- **A. hippocampus; impair.**
+- B. ventral striatum; impair.
+- C. thalamus; enhance
+- D. cerebral cortex; enhance.
+
+---
+
+For the next three (3) questions match the correct label to the letters in the figure below.
+
+:::: {.columns}
+::: {.column width=50%}
+13)	Third Ventricle
+  - **C**
+14)	Lateral Ventricle
+  - **A**
+
+15)	Fourth Ventricle
+  - **B**
+:::
+::: {.column width=50%}
+![](../include/img/exam-03-fig-01.jpg)
+:::
+::::
+
+---
+
+16)	Receptors in the skin provide information about all of the following object properties EXCEPT:
+
+- A. Texture
+- B. Temperature
+- **C. Color**
+- D. Shape
+
+---
+
+17)	Room-temperature foods with capsaicin “taste” spicy and “feel” hot because ________.
+
+- **A. Receptors in your mouth respond both to chemical cues and increases in temperature.**
+- B. Receptors in your mouth don’t distinguish between chemical properties.
+- C. Painful stimuli can trigger thermal receptors.
+- D. Taste and touch sensations are completely isolated from one another.
+
+---
+
+18)	According to the Centers for Disease Control (CDC), total daily sleep _____.
+
+- A. remains constant across the lifespan.
+- B. increases then decreases in early adulthood.
+- **C. largely declines across the lifespan.**
+- D. declines then increases sharply in middle age.
+
+---
+
+19)	Sleep deprivation has wide-ranging consequences for health.
+
+- A. False
+- **B. True.**
+
+---
+
+20)	Polysomnography is a measurement technique used in studying physiological responses to _____.
+
+- A. Stress-provoking events.
+- B. Wakefulness and paradoxical (REM) sleep. 
+- **C. Sleep.**
+- D. Sensory deprivation.
+
+---
+
+21)	When studying EEG patterns during sleep, researchers often focus on patterns in _____ and ____.
+
+- A. phase; temperature
+- B. sign; voltage
+- C. blood oxygen levels; myelination
+- **D. frequency; amplitude**
+
+---
+
+22)	Information about painful stimulation projects to the brain via neurons that are ______ myelinated, ______ in diameter, and ______.
+
+- A. Thickly; large; fast. 
+- B. Thickly; small in; fast
+- **C. Thinly; small in; relatively slow.**
+- D. Thickly; large; relatively slow.
+
+---
+
+23)	Touch receptors enervating the skin on the ______ have especially small receptive fields.
+
+- **A. Face**
+- B. Calf 
+- C. Neck 
+- D. Back
+
+---
+
+24)	Perceptual sensitivity (detecting sensations of small magnitude) is NOT related to which of the following?
+
+- A. Receptor density.
+- **B. Speed of propagation.**
+- C. The psychophysical just-noticeable difference (JND).
+- D. Size of the cortical area.
+
+---
+
+25)	In response to a typical, acute (short duration) environmental stressor, cortisol levels ____.              .
+
+- A. control activation of the SAM axis
+- B. rise, fall below baseline levels, then return
+- C. rise and stay elevated
+- **D. rise then return to baseline levels after a short period**
+
+---
+ 
+26)	The ________ is the region of the thalamus that responds to and relays somatosensory information to the cerebral cortex.
+
+- A. Nucleus accumbens
+- **B. Ventral posterior lateral nucleus**
+- C. Ventral striatum
+- D. Suprachiasmatic nucleus
+
+---
+
+Indicate the letter of the lobe that corresponds to the location of each sensory or motor cortical area.
+
+:::: {.columns}
+::: {.column width=50%}
+27)	Location of the primary somatosensory cortex (S1).
+  - **B**
+
+28)	Location of the primary auditory cortex (A1).
+  - **C**
+:::
+::: {.column width=50%}
+![](../include/img/exam-03-fig-02.jpg)
+:::
+::::
+
+---
+
+Indicate the letter of the lobe that corresponds to the location of each sensory or motor cortical area.
+
+:::: {.columns}
+::: {.column width=50%}
+29)	Location of the primary motor cortex (M1).
+  - **A**
+
+30)	Location of the primary visual cortex (V1).
+  - **D**
+:::
+::: {.column width=50%}
+![](../include/img/exam-03-fig-02.jpg)
+:::
+::::
+
+---
+
+31)	The myotatic stretch reflex ensures that skeletal muscles ______.
+
+- A. maintain a somatotopic map
+- B. stabilize gaze in response to head movements
+- **C. respond quickly to changes in tension or length**
+- D. respond to acetylcholine when needed
+
+---
+
+32)	The ______ of your smartphone is analogous to the pressure receptors in your skin.
+
+- A. accelerometer 
+- B. cellular radio 
+- **C. touch screen**
+- D. GPS transmitter
+
+---
+
+33)	During REM sleep, motor neurons that control other muscles are hyperpolarized; neurons that control eye muscles are ____.
+
+- A. responsive to external stimulation from the retina
+- B. connected directly to the thalamus
+- C. hyperactivated 
+- **D. not**
+
+---
+
+34)	Milner and Olds discovered that electrical stimulation of the medial forebrain bundle connecting the VTA and the nucleus accumbens caused experimental animals to __________.
+
+- **A. change their behavior to seek out ever more frequent stimulation** 
+- B. hippocampus; amygdala 
+- C. temporal cortex; striatum 
+- D. hypothalamus; pituitary
+
+---
+
+35)	Time-keeping neurons in the ____ synchronize circadian changes in the day/night cycle by means of a direct projection from the ____.
+
+- A. melatonin; hypothalamus
+- B. hippocampus; cochlea
+- **C. SCN; retina**
+- D. SCN; posterior pituitary
+
+---
+
+36)	The ___ and ___ combine to control the eye’s optical refraction (capacity to bend light).
+
+- A. rods; cones
+- **B. cornea; lens**
+- C. photoreceptors; retinal ganglion cells
+- D. fovea; optic disk
+
+---
+
+37)	Green and red colors are detected by medium and long wavelength cones whose peak responses are surprisingly close to one another in wavelength.
+
+- **A. True.**
+- B. False.
+
+---
+
+38)	The diameter of receptive fields in the periphery of the retina tends to be ___ those found in the fovea.
+
+- A. similar to
+- B. more square-shaped than
+- C. smaller than
+- **D. larger than**
+
+---
+
+39)	The second cranial (CN II) or ____ nerve makes a distinctive X-like pattern on the ventral surface of the forebrain when two different nerve bundles cross on their way to the thalamus.
+
+- **A. optic**
+- B. olfactory
+- C. oculomotor
+- D. trigeminal
+
+---
+
+40)	Center-surround receptive fields (in vision or the somatosensory system) detect local ____ in light or pressure.
+
+- A. hippocampus 
+- B. cerebral cortex 
+- **C. differences**
+- D. striatum
+
+# Section B. Bonus Questions
+
+---
+
+41)	Primary visual cortex contains a _____ map of the visual field in which the ____ is/are disproportionately represented.
+
+- A. color-coded; on-center receptive fields.
+- **B. retinotopic; fovea**
+- C. topological; peripheral retina
+- D. somatotopic; finger
+
+---
+
+42)	The projection from the ______ to the ______ is a major pathway in the brain’s ‘reward’ system.
+
+- **A. Ventral tegmental area (VTA); nucleus accumbens/ventral striatum.**
+- B. Substantia nigra; striatum.
+- C. Ventral tegmental area (VTA); amygdala. 
+- D. Hypothalamus; adrenal medulla.
+
+---
+
+43)	Which areas of the body have large somatosensory and motor representations in the cerebral cortex?
+
+- **A. Fingers, lips and tongue.**
+- B. Arms, feet.
+- C. Back; upper legs. 
+- D. Neck, eyes.

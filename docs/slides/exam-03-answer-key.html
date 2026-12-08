@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-contrib/fontawesome-7-free-7.2.0/fontawesome.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.9.37">
+
+  <meta name="author" content="Rick Gilmore">
+  <title>PSYCH 260.001 – Exam 03</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-445e7e3b1c5f75a9ba11066bf069e70f.css">
+  <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+  <style>
+  .reveal div.callout-answer.callout {
+    border-left-color: blue;
+  }
+  .reveal div.callout-answer.callout-style-default .callout-title {
+    background-color: rgb(from blue r g b / 13%);
+  }
+  .reveal div.callout-answer.callout-style-default .callout-icon::before, .reveal div.callout-answer.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 7 Free';
+    font-weight: 900;
+    font-style: normal;
+    content: '\f5dc' !important;
+    background-image: none;
+  }
+  .reveal div.callout-question.callout {
+    border-left-color: pink;
+  }
+  .reveal div.callout-question.callout-style-default .callout-title {
+    background-color: rgb(from pink r g b / 13%);
+  }
+  .reveal div.callout-question.callout-style-default .callout-icon::before, .reveal div.callout-question.callout-titled .callout-icon::before {
+    font-family: 'Font Awesome 7 Free';
+    font-weight: 900;
+    font-style: normal;
+    content: '\3f' !important;
+    background-image: none;
+  }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Exam 03</h1>
+  <p class="subtitle">Answer key</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Rick Gilmore 
+</div>
+        <p class="quarto-title-affiliation">
+            Department of Psychology
+          </p>
+    </div>
+</div>
+
+</section>
+<section>
+<section id="a.-main-40-points" class="title-slide slide level1 center">
+<h1>A. Main (40 points)</h1>
+
+</section>
+<section class="slide level2">
+
+<ol type="1">
+<li>Skeletal muscles are enervated by two motor fibers: The ____ motor neuron contracts extrafusal (force-producing) fibers and the ____ motor neuron contracts intrafusal fibers that contain the stretch receptor.</li>
+</ol>
+<ul>
+<li>A. myelinated; unmyelinated.</li>
+<li><strong>B. alpha; gamma.</strong></li>
+<li>C. Ia afferent; somatosensory.</li>
+<li>D. beta; alpha.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="2" type="1">
+<li>The ____ is forebrain nucleus that means “almond” in Greek. It is found deep within the ____ lobe.</li>
+</ol>
+<ul>
+<li><strong>A. amygdala; temporal</strong></li>
+<li>B. Hippocampus; temporal</li>
+<li>C. Thalamus; occipital</li>
+<li>D. Basal ganglia; frontal</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="3" type="1">
+<li>The amygdala provides major input to this region of the diencephalon, an area that itself controls the endocrine and autonomic nervous systems.</li>
+</ol>
+<ul>
+<li>A. hippocampus</li>
+<li><strong>B. hypothalamus</strong></li>
+<li>C. thalamus</li>
+<li>D. pineal gland</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="4" type="1">
+<li>According to fMRI evidence, the amygdala selectively responds to fear-provoking stimuli and to fearful internal states, but not to other affective stimuli.</li>
+</ol>
+<ul>
+<li><strong>A. False</strong></li>
+<li>B. True</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="5" type="1">
+<li>An important distinction between events that are stressors concerns whether ____.</li>
+</ol>
+<ul>
+<li><strong>A. they are short-duration (acute) or persistent (chronic)</strong></li>
+<li>B. they evoke sympathetic or parasympathetic nervous system activity</li>
+<li>C. they evoke endocrine responses (e.g., cortisol release) or not</li>
+<li>D. they activate the hypothalamus or just the thalamus</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="6" type="1">
+<li>Brain circuits that control some behaviors and physiological responses associated with different emotions appear similar in humans and non-human animals.</li>
+</ol>
+<ul>
+<li><strong>A. True.</strong></li>
+<li>B. False.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="7" type="1">
+<li>Which of the following structures releases cortisol into the bloodstream?</li>
+</ol>
+<ul>
+<li>A. Hypothalamus.</li>
+<li>B. Anterior pituitary.</li>
+<li>C. Posterior pituitary.</li>
+<li><strong>D. Adrenal cortex.</strong></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="8" type="1">
+<li>The neurotransmitter __________ is released by motor neurons onto muscle fibers in the PNS:</li>
+</ol>
+<ul>
+<li>A. Glutamate</li>
+<li>B. Dopamine</li>
+<li><strong>C. Acetylcholine</strong></li>
+<li>D. Melatonin</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="9" type="1">
+<li>Both ____ and ____ are hormones with circadian (daily) release patterns.</li>
+</ol>
+<ul>
+<li>A. norepinephrine; dopamine</li>
+<li>B. arginine vasopressin; melatonin</li>
+<li>C. oxytocin; cortisol</li>
+<li><strong>D. cortisol; melatonin</strong></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="10" type="1">
+<li>Which of the following are not examples of questions that interoceptive sensory systems provide information about?</li>
+</ol>
+<ul>
+<li><strong>A. Where is that tiger moving and how fast?</strong></li>
+<li>B. Am I hot or cold?</li>
+<li>C. Am I hungry or thirsty?</li>
+<li>D. Am I tired or full of energy?</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="11" type="1">
+<li>Which of the following events must occur for neurotransmitter to be released from an axon’s presynaptic terminal?</li>
+</ol>
+<ul>
+<li>A. Voltage-gated K+ channels must open to permit K+ to enter the cell.</li>
+<li><strong>B. Voltage-gated Ca++ channels must open to permit Ca++ to enter the cell.</strong></li>
+<li>C. Neurotransmitters must diffuse through the cytoplasm to the presynaptic membrane.</li>
+<li>D. None of the above.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="12" type="1">
+<li>The ____ is a memory-related structure with receptors for cortisol. This partially explains why chronic stress can ____ memory.</li>
+</ol>
+<ul>
+<li><strong>A. hippocampus; impair.</strong></li>
+<li>B. ventral striatum; impair.</li>
+<li>C. thalamus; enhance</li>
+<li>D. cerebral cortex; enhance.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<p>For the next three (3) questions match the correct label to the letters in the figure below.</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<ol start="13" type="1">
+<li>Third Ventricle</li>
+</ol>
+<ul>
+<li><strong>C</strong></li>
+</ul>
+<ol start="14" type="1">
+<li>Lateral Ventricle</li>
+</ol>
+<ul>
+<li><strong>A</strong></li>
+</ul>
+<ol start="15" type="1">
+<li>Fourth Ventricle</li>
+</ol>
+<ul>
+<li><strong>B</strong></li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><a href="../include/img/exam-03-fig-01.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img data-src="../include/img/exam-03-fig-01.jpg"></a></p>
+</div></div>
+</section>
+<section class="slide level2">
+
+<ol start="16" type="1">
+<li>Receptors in the skin provide information about all of the following object properties EXCEPT:</li>
+</ol>
+<ul>
+<li>A. Texture</li>
+<li>B. Temperature</li>
+<li><strong>C. Color</strong></li>
+<li>D. Shape</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="17" type="1">
+<li>Room-temperature foods with capsaicin “taste” spicy and “feel” hot because ________.</li>
+</ol>
+<ul>
+<li><strong>A. Receptors in your mouth respond both to chemical cues and increases in temperature.</strong></li>
+<li>B. Receptors in your mouth don’t distinguish between chemical properties.</li>
+<li>C. Painful stimuli can trigger thermal receptors.</li>
+<li>D. Taste and touch sensations are completely isolated from one another.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="18" type="1">
+<li>According to the Centers for Disease Control (CDC), total daily sleep _____.</li>
+</ol>
+<ul>
+<li>A. remains constant across the lifespan.</li>
+<li>B. increases then decreases in early adulthood.</li>
+<li><strong>C. largely declines across the lifespan.</strong></li>
+<li>D. declines then increases sharply in middle age.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="19" type="1">
+<li>Sleep deprivation has wide-ranging consequences for health.</li>
+</ol>
+<ul>
+<li>A. False</li>
+<li><strong>B. True.</strong></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="20" type="1">
+<li>Polysomnography is a measurement technique used in studying physiological responses to _____.</li>
+</ol>
+<ul>
+<li>A. Stress-provoking events.</li>
+<li>B. Wakefulness and paradoxical (REM) sleep.</li>
+<li><strong>C. Sleep.</strong></li>
+<li>D. Sensory deprivation.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="21" type="1">
+<li>When studying EEG patterns during sleep, researchers often focus on patterns in _____ and ____.</li>
+</ol>
+<ul>
+<li>A. phase; temperature</li>
+<li>B. sign; voltage</li>
+<li>C. blood oxygen levels; myelination</li>
+<li><strong>D. frequency; amplitude</strong></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="22" type="1">
+<li>Information about painful stimulation projects to the brain via neurons that are ______ myelinated, ______ in diameter, and ______.</li>
+</ol>
+<ul>
+<li>A. Thickly; large; fast.</li>
+<li>B. Thickly; small in; fast</li>
+<li><strong>C. Thinly; small in; relatively slow.</strong></li>
+<li>D. Thickly; large; relatively slow.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="23" type="1">
+<li>Touch receptors enervating the skin on the ______ have especially small receptive fields.</li>
+</ol>
+<ul>
+<li><strong>A. Face</strong></li>
+<li>B. Calf</li>
+<li>C. Neck</li>
+<li>D. Back</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="24" type="1">
+<li>Perceptual sensitivity (detecting sensations of small magnitude) is NOT related to which of the following?</li>
+</ol>
+<ul>
+<li>A. Receptor density.</li>
+<li><strong>B. Speed of propagation.</strong></li>
+<li>C. The psychophysical just-noticeable difference (JND).</li>
+<li>D. Size of the cortical area.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="25" type="1">
+<li>In response to a typical, acute (short duration) environmental stressor, cortisol levels ____. .</li>
+</ol>
+<ul>
+<li>A. control activation of the SAM axis</li>
+<li>B. rise, fall below baseline levels, then return</li>
+<li>C. rise and stay elevated</li>
+<li><strong>D. rise then return to baseline levels after a short period</strong></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="26" type="1">
+<li>The ________ is the region of the thalamus that responds to and relays somatosensory information to the cerebral cortex.</li>
+</ol>
+<ul>
+<li>A. Nucleus accumbens</li>
+<li><strong>B. Ventral posterior lateral nucleus</strong></li>
+<li>C. Ventral striatum</li>
+<li>D. Suprachiasmatic nucleus</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<p>Indicate the letter of the lobe that corresponds to the location of each sensory or motor cortical area.</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<ol start="27" type="1">
+<li>Location of the primary somatosensory cortex (S1).</li>
+</ol>
+<ul>
+<li><strong>B</strong></li>
+</ul>
+<ol start="28" type="1">
+<li>Location of the primary auditory cortex (A1).</li>
+</ol>
+<ul>
+<li><strong>C</strong></li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><a href="../include/img/exam-03-fig-02.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img data-src="../include/img/exam-03-fig-02.jpg"></a></p>
+</div></div>
+</section>
+<section class="slide level2">
+
+<p>Indicate the letter of the lobe that corresponds to the location of each sensory or motor cortical area.</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<ol start="29" type="1">
+<li>Location of the primary motor cortex (M1).</li>
+</ol>
+<ul>
+<li><strong>A</strong></li>
+</ul>
+<ol start="30" type="1">
+<li>Location of the primary visual cortex (V1).</li>
+</ol>
+<ul>
+<li><strong>D</strong></li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><a href="../include/img/exam-03-fig-02.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img data-src="../include/img/exam-03-fig-02.jpg"></a></p>
+</div></div>
+</section>
+<section class="slide level2">
+
+<ol start="31" type="1">
+<li>The myotatic stretch reflex ensures that skeletal muscles ______.</li>
+</ol>
+<ul>
+<li>A. maintain a somatotopic map</li>
+<li>B. stabilize gaze in response to head movements</li>
+<li><strong>C. respond quickly to changes in tension or length</strong></li>
+<li>D. respond to acetylcholine when needed</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="32" type="1">
+<li>The ______ of your smartphone is analogous to the pressure receptors in your skin.</li>
+</ol>
+<ul>
+<li>A. accelerometer</li>
+<li>B. cellular radio</li>
+<li><strong>C. touch screen</strong></li>
+<li>D. GPS transmitter</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="33" type="1">
+<li>During REM sleep, motor neurons that control other muscles are hyperpolarized; neurons that control eye muscles are ____.</li>
+</ol>
+<ul>
+<li>A. responsive to external stimulation from the retina</li>
+<li>B. connected directly to the thalamus</li>
+<li>C. hyperactivated</li>
+<li><strong>D. not</strong></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="34" type="1">
+<li>Milner and Olds discovered that electrical stimulation of the medial forebrain bundle connecting the VTA and the nucleus accumbens caused experimental animals to __________.</li>
+</ol>
+<ul>
+<li><strong>A. change their behavior to seek out ever more frequent stimulation</strong></li>
+<li>B. hippocampus; amygdala</li>
+<li>C. temporal cortex; striatum</li>
+<li>D. hypothalamus; pituitary</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="35" type="1">
+<li>Time-keeping neurons in the ____ synchronize circadian changes in the day/night cycle by means of a direct projection from the ____.</li>
+</ol>
+<ul>
+<li>A. melatonin; hypothalamus</li>
+<li>B. hippocampus; cochlea</li>
+<li><strong>C. SCN; retina</strong></li>
+<li>D. SCN; posterior pituitary</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="36" type="1">
+<li>The ___ and ___ combine to control the eye’s optical refraction (capacity to bend light).</li>
+</ol>
+<ul>
+<li>A. rods; cones</li>
+<li><strong>B. cornea; lens</strong></li>
+<li>C. photoreceptors; retinal ganglion cells</li>
+<li>D. fovea; optic disk</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="37" type="1">
+<li>Green and red colors are detected by medium and long wavelength cones whose peak responses are surprisingly close to one another in wavelength.</li>
+</ol>
+<ul>
+<li><strong>A. True.</strong></li>
+<li>B. False.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="38" type="1">
+<li>The diameter of receptive fields in the periphery of the retina tends to be ___ those found in the fovea.</li>
+</ol>
+<ul>
+<li>A. similar to</li>
+<li>B. more square-shaped than</li>
+<li>C. smaller than</li>
+<li><strong>D. larger than</strong></li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="39" type="1">
+<li>The second cranial (CN II) or ____ nerve makes a distinctive X-like pattern on the ventral surface of the forebrain when two different nerve bundles cross on their way to the thalamus.</li>
+</ol>
+<ul>
+<li><strong>A. optic</strong></li>
+<li>B. olfactory</li>
+<li>C. oculomotor</li>
+<li>D. trigeminal</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="40" type="1">
+<li>Center-surround receptive fields (in vision or the somatosensory system) detect local ____ in light or pressure.</li>
+</ol>
+<ul>
+<li>A. hippocampus</li>
+<li>B. cerebral cortex</li>
+<li><strong>C. differences</strong></li>
+<li>D. striatum</li>
+</ul>
+</section></section>
+<section>
+<section id="section-b.-bonus-questions" class="title-slide slide level1 center">
+<h1>Section B. Bonus Questions</h1>
+
+</section>
+<section class="slide level2">
+
+<ol start="41" type="1">
+<li>Primary visual cortex contains a _____ map of the visual field in which the ____ is/are disproportionately represented.</li>
+</ol>
+<ul>
+<li>A. color-coded; on-center receptive fields.</li>
+<li><strong>B. retinotopic; fovea</strong></li>
+<li>C. topological; peripheral retina</li>
+<li>D. somatotopic; finger</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="42" type="1">
+<li>The projection from the ______ to the ______ is a major pathway in the brain’s ‘reward’ system.</li>
+</ol>
+<ul>
+<li><strong>A. Ventral tegmental area (VTA); nucleus accumbens/ventral striatum.</strong></li>
+<li>B. Substantia nigra; striatum.</li>
+<li>C. Ventral tegmental area (VTA); amygdala.</li>
+<li>D. Hypothalamus; adrenal medulla.</li>
+</ul>
+</section>
+<section class="slide level2">
+
+<ol start="43" type="1">
+<li>Which areas of the body have large somatosensory and motor representations in the cerebral cortex?</li>
+</ol>
+<ul>
+<li><strong>A. Fingers, lips and tongue.</strong></li>
+<li>B. Arms, feet.</li>
+<li>C. Back; upper legs.</li>
+<li>D. Neck, eyes.</li>
+</ul>
+
+
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<p><img src="https://brand.psu.edu/images/backgrounds/penn-state-shield.jpg" class="slide-logo"></p>
+<div class="footer footer-default">
+<p><a href="https://psu-psychology.github.io/psych-260-2026-fall">PSY 260.001</a> | © 2026 Rick Gilmore under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="../site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="../site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="../site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="../site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="../site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="../site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'chalkboard': {"buttons":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'none',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1050,
+
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+                // default icon
+                link.classList.add("external");
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
+    
+
+</body></html>

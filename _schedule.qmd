@@ -333,7 +333,9 @@
 
 ### Wed, Dec 09 {-}
 
-*Exam 3 results* OR *The speed of thought*
+*The speed of thought*
+
+- Exam 03 [answer key](slides/exam-03-answer-key.qmd)
 
 ### Fri, Dec 11
 

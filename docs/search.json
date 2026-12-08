@@ -5793,7 +5793,7 @@
     "href": "evaluation.html",
     "title": "Evaluation",
     "section": "",
-    "text": "Warning\n\n\n\nThis page is under construction.",
+    "text": "Component\nDescription\nPoints\n\n\n\n\nExams\nThere will be three (3) in-class examinations, plus a final held during the exam period that is partially cumulative. Each exam is worth 40 points. The top 3 of 4 exam scores will count toward your final grade. You must take the final, butYou may choose to drop (or not take) one of the other three exams.\n120\n\n\nQuizzes\nThere will be four (4) in-class quizzes. Each quiz is worth 10 points. The top 3 of 4 quiz scores will count toward your final grade.\n30\n\n\n\nTOTAL POINTS POSSIBLE\n150\n\n\nExtra Credit\nThere may be extra credit opportunities provided at random and unannounced times during the semester. Come to class in order to benefit from them.",
     "crumbs": [
       "Evaluation"
     ]
@@ -5802,8 +5802,8 @@
     "objectID": "evaluation.html#eval-components",
     "href": "evaluation.html#eval-components",
     "title": "Evaluation",
-    "section": "Elements",
-    "text": "Elements\n\n\n\n\n\n\n\n\nComponent\nDescription\nPoints\n\n\n\n\nExams\nThere will be three (3) in-class examinations, plus a final held during the exam period that is partially cumulative. Each exam is worth 40 points. The top 3 of 4 exam scores will count toward your final grade. You must take the final, butYou may choose to drop (or not take) one of the other three exams.\n120\n\n\nQuizzes\nThere will be four (4) in-class quizzes. Each quiz is worth 10 points. The top 3 of 4 quiz scores will count toward your final grade.\n30\n\n\n\nTOTAL POINTS POSSIBLE\n150\n\n\nExtra Credit\nThere may be extra credit opportunities provided at random and unannounced times during the semester. Come to class in order to benefit from them.",
+    "section": "",
+    "text": "Component\nDescription\nPoints\n\n\n\n\nExams\nThere will be three (3) in-class examinations, plus a final held during the exam period that is partially cumulative. Each exam is worth 40 points. The top 3 of 4 exam scores will count toward your final grade. You must take the final, butYou may choose to drop (or not take) one of the other three exams.\n120\n\n\nQuizzes\nThere will be four (4) in-class quizzes. Each quiz is worth 10 points. The top 3 of 4 quiz scores will count toward your final grade.\n30\n\n\n\nTOTAL POINTS POSSIBLE\n150\n\n\nExtra Credit\nThere may be extra credit opportunities provided at random and unannounced times during the semester. Come to class in order to benefit from them.",
     "crumbs": [
       "Evaluation"
     ]
@@ -11992,5 +11992,229 @@
       "Slides",
       "Wk 15 • Mon Dec 07"
     ]
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#announcements",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#announcements",
+    "title": "Speed of thought lab",
+    "section": "Announcements",
+    "text": "Announcements\n\nExam 4\n\nWednesday, December 16, 2026, 4:40p - 6:30p, Business Building 007\n40 questions + bonus\n\nSEEQ scores now live\nExam 3 answers"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#todays-topics",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#todays-topics",
+    "title": "Speed of thought lab",
+    "section": "Today’s topics",
+    "text": "Today’s topics\n\nWhat is the speed of thought?"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#question",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#question",
+    "title": "Speed of thought lab",
+    "section": "Question",
+    "text": "Question\n\nHow fast does the nervous system conduct information?\nSome prior evidence. Spring 2017 data\n\nProprioception vs. touch\nTable of typical values from Wikipedia: https://en.wikipedia.org/wiki/Nerve_conduction_velocity\n\nWhy do we care?"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#prediction",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#prediction",
+    "title": "Speed of thought lab",
+    "section": "Prediction",
+    "text": "Prediction\nWe predict that the speed of nervous system conduction will be …\nBetween 40 and 60 m/s."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#method",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#method",
+    "title": "Speed of thought lab",
+    "section": "Method",
+    "text": "Method\n\nSpeed (\\(s\\)) = Distance (\\(d\\))/Time (\\(t\\)), then \\(t=d/s\\)\nChain of participants to make distance larger\n\nIf typical person ~ 1.5 m, then\nat \\(s=30\\) m/s, \\(t = d/s \\rightarrow 1.5/30\\) = 0.05 secs.\nHelpful to have \\(n\\) participants, where \\(n&gt;20\\) or so."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#condition-1-ankle",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#condition-1-ankle",
+    "title": "Speed of thought lab",
+    "section": "Condition 1 (ankle)",
+    "text": "Condition 1 (ankle)\n\nSqueeze (pull on) ankle\nankle_shoulder + shoulder_brain + brain_decide + brain_shoulder + shoulder_hand"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#condition-2-shoulder",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#condition-2-shoulder",
+    "title": "Speed of thought lab",
+    "section": "Condition 2 (shoulder)",
+    "text": "Condition 2 (shoulder)\n\nSqueeze (pull on) shoulder\nshoulder_brain + brain_decide + brain_shoulder + shoulder_hand\nCondition 1 - Condition 2\nankle_shoulder + shoulder_brain + brain_decide + brain_shoulder + shoulder_hand"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#measure",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#measure",
+    "title": "Speed of thought lab",
+    "section": "Measure",
+    "text": "Measure\n\nsum(ankle_shoulder) for all participants -&gt; Distance\nmean(time(Condition 1)) - mean(time(Condition 2)) -&gt; Time\nSpeed = Distance/Time"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#materials",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#materials",
+    "title": "Speed of thought lab",
+    "section": "Materials",
+    "text": "Materials\n\nStop watch (or phone app)\nTape measure"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#decisions",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#decisions",
+    "title": "Speed of thought lab",
+    "section": "Decisions",
+    "text": "Decisions\n\nSame hand or dominant?\nAlternate ankle/shoulder or one condition before the other?\nHow many trials?\n\nFixed number = 3\nWhen reach asymptote?\n\nHow decide asymptote?"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#data-files",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#data-files",
+    "title": "Speed of thought lab",
+    "section": "Data files",
+    "text": "Data files\n\nGoogle Sheets Data file with body measurements\n\nparticipant, ankleshoulder (cm)\n\nData file with reaction times\n\ntrial {1…n}, condition {ankle, shoulder}, time (s)"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#results",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#results",
+    "title": "Speed of thought lab",
+    "section": "Results",
+    "text": "Results"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#download-data-as-csv",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#download-data-as-csv",
+    "title": "Speed of thought lab",
+    "section": "Download data as CSV",
+    "text": "Download data as CSV\n\nCSV = “comma-separated value”\n\n\n\nCode\nss &lt;- \"https://docs.google.com/spreadsheets/d/1sBrpydDfBbdy2JsRif9xy6SbJM1wsDCj1y0VayjpeC8/edit?gid=1466707460#gid=1466707460\"\n\nif (params$test_data) {\n  distance_all &lt;- readr::read_csv(\"../include/csv/distance-test.csv\")\n  time &lt;- readr::read_csv(\"../include/csv/time-test.csv\")\n} else {\n  distance_all &lt;- googlesheets4::read_sheet(ss, sheet = \"distance\")\n  time &lt;- googlesheets4::read_sheet(ss, sheet = \"time\")\n}"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#tidy-data",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#tidy-data",
+    "title": "Speed of thought lab",
+    "section": "Tidy data",
+    "text": "Tidy data\n\n\nCode\ndistance &lt;- distance_all |&gt;\n  dplyr::select(participant.id, ankleshoulder) |&gt;\n  dplyr::filter(!is.na(ankleshoulder))"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#measuring-distance",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#measuring-distance",
+    "title": "Speed of thought lab",
+    "section": "Measuring distance",
+    "text": "Measuring distance\n\n\nCode\ndist.hist &lt;- ggplot(data = distance, aes(x=ankleshoulder)) +\n  geom_histogram(bins = 5) +\n  xlab(\"Ankle/Shoulder Distance (cm)\")\ndist.hist"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#sum-distance",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#sum-distance",
+    "title": "Speed of thought lab",
+    "section": "Sum distance",
+    "text": "Sum distance\n\n\n   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. \n  100.0   110.0   127.5   131.8   147.8   180.0 \n\n\nThe total distance is 1582 cm."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#measuring-time",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#measuring-time",
+    "title": "Speed of thought lab",
+    "section": "Measuring time",
+    "text": "Measuring time"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#calculate-time-difference",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#calculate-time-difference",
+    "title": "Speed of thought lab",
+    "section": "Calculate time difference",
+    "text": "Calculate time difference"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#calculating-speed",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#calculating-speed",
+    "title": "Speed of thought lab",
+    "section": "Calculating speed",
+    "text": "Calculating speed"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#plot-time-series-of-speeds",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#plot-time-series-of-speeds",
+    "title": "Speed of thought lab",
+    "section": "Plot time series of speeds",
+    "text": "Plot time series of speeds"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#discussion",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#discussion",
+    "title": "Speed of thought lab",
+    "section": "Discussion",
+    "text": "Discussion\n\nWe tested the mean speed of neural propagation in a sample of \\(n\\)=12 college-age adults.\nThe mean speed of neural propagation over - trials was -1.8696364 m/s with a range of [-15.82, 15.82] m/s. However, the median was -1.4381818 m/s.\nThis value is/is not in the range we predicted. It is slower by a factor of 2-3.\nThese findings are/are not generally in accord with values we would expect from the literature."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#limitations",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#limitations",
+    "title": "Speed of thought lab",
+    "section": "Limitations",
+    "text": "Limitations"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#how-to-replicateextendmodify",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#how-to-replicateextendmodify",
+    "title": "Speed of thought lab",
+    "section": "How to replicate/extend/modify",
+    "text": "How to replicate/extend/modify\n\nAddress measurement limitations.\nRecruiting could be clearer about what’s involved."
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#main-points",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#main-points",
+    "title": "Speed of thought lab",
+    "section": "Main points",
+    "text": "Main points\n\nLearning and memory involve changes in neural firing, circuitry\n\nAnd probably molecular changes inside neurons\n\nHebbian learning a type of associative learning"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#main-points-1",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#main-points-1",
+    "title": "Speed of thought lab",
+    "section": "Main points",
+    "text": "Main points\n\nNMDA-R is coincidence detector\n\nMolecular basis of one form of long-term potentiation (LTP)\n\nUnlike computers, brains store different types of information stored in different brain systems"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#next-time",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#next-time",
+    "title": "Speed of thought lab",
+    "section": "Next time",
+    "text": "Next time\n\nExam 4 review\nThe Cerebral Symphony"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#next-time-1",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#next-time-1",
+    "title": "Speed of thought lab",
+    "section": "Next time",
+    "text": "Next time\n\nFrontiers in neuroscience\nExam 4 review\nThe Cerebral Symphony"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#about",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#about",
+    "title": "Speed of thought lab",
+    "section": "About",
+    "text": "About\nThis talk was produced using Quarto, using the RStudio Integrated Development Environment (IDE), version 2026.11.0.203.\nThe source files are in R and R Markdown, then rendered to HTML using the revealJS framework. The HTML slides are hosted in a GitHub repo and served by GitHub pages: https://psu-psychology.github.io/psych-260-2026-fall/"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#references",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#references",
+    "title": "Speed of thought lab",
+    "section": "References",
+    "text": "References"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#limitations-1",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#limitations-1",
+    "title": "Speed of thought lab",
+    "section": "Limitations",
+    "text": "Limitations"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#setup",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#setup",
+    "title": "Speed of thought lab",
+    "section": "Setup",
+    "text": "Setup"
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#discussion-1",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#discussion-1",
+    "title": "Speed of thought lab",
+    "section": "Discussion",
+    "text": "Discussion\n\nHow fast is fast?\n\nhttps://share.google/aimode/cPKT0F6cqJlWebE7v\n\nIf a fast visual RT is 200 ms, then how far has the signal traveled?\n\n\\(d=s*t\\), So, @ 40-60 m/s * 0.2 s = 8-12 m.\nIt’s not 8-12 m from your eye to brain and from your brain to your fingers…\nWhere does the signal go?"
   }
 ]
