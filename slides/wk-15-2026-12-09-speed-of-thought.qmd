@@ -7,6 +7,15 @@ params:
 
 # Preliminaries
 
+---
+
+::: {#fig-life-in-the-fast-lane}
+
+<iframe width="1280" height="450" src="https://www.youtube.com/embed/PhC7Gh84CdY?si=-xcgaFQ-yanTbYuX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+@Eagles2024-os
+:::
+
 ## Announcements
 
 - Exam 4
@@ -31,16 +40,15 @@ params:
 
 ## Prediction
 
-We predict that the speed of nervous system conduction will be ...
+- We predict that the speed of nervous system conduction will be...
 
-Between 40 and 60  m/s.
-    
 ## Method
 
 - Speed ($s$) = Distance ($d$)/Time ($t$), then $t=d/s$
 - Chain of participants to make distance larger
     + If typical person ~ 1.5 m, then 
     + at $s=30$ m/s, $t = d/s \rightarrow 1.5/30$ = `r 1.5/30` secs.
+      - If individual reaction times are at least .2-3. secs, we need at least 5-6 people in the chain
     - Helpful to have $n$ participants, where $n>20$ or so.
 
 ## Condition 1 (ankle)
@@ -68,12 +76,12 @@ Between 40 and 60  m/s.
 
 ## Decisions
 
-- Same hand ~~or dominant~~?
-- Alternate ankle/shoulder ~~or one condition before the other~~?
+- Same hand or dominant?
+- Alternate ankle/shoulder or one condition before the other?
 - How many trials?
-    + Fixed number = 3
-    + ~~When reach asymptote?~~
-        - ~~How decide asymptote?~~
+    + Fixed number? How many?
+    + When reach asymptote?
+        - How decide asymptote?
     
 ## Data files
 

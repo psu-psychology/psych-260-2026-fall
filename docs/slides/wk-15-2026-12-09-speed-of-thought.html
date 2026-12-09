@@ -101,7 +101,27 @@
     code span.va { color: #111111; } /* Variable */
     code span.vs { color: #20794d; } /* VerbatimString */
     code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+      margin-bottom: 0em;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-445e7e3b1c5f75a9ba11066bf069e70f.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -250,6 +270,20 @@ Rick Gilmore
 <h1>Preliminaries</h1>
 
 </section>
+<section class="slide level2">
+
+<div id="fig-life-in-the-fast-lane" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-fig">
+<div aria-describedby="fig-life-in-the-fast-lane-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<iframe width="1280" height="450" src="https://www.youtube.com/embed/PhC7Gh84CdY?si=-xcgaFQ-yanTbYuX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
+</iframe>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-life-in-the-fast-lane-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: <span class="citation" data-cites="Eagles2024-os">Eagles (<a href="#/references" role="doc-biblioref" onclick="">2024</a>)</span>
+</figcaption>
+</figure>
+</div>
+</section>
 <section id="announcements" class="slide level2">
 <h2>Announcements</h2>
 <ul>
@@ -287,8 +321,9 @@ Rick Gilmore
 </section>
 <section id="prediction" class="slide level2">
 <h2>Prediction</h2>
-<p>We predict that the speed of nervous system conduction will be …</p>
-<p>Between 40 and 60 m/s.</p>
+<ul>
+<li>We predict that the speed of nervous system conduction will be…</li>
+</ul>
 </section>
 <section id="method" class="slide level2">
 <h2>Method</h2>
@@ -297,7 +332,10 @@ Rick Gilmore
 <li>Chain of participants to make distance larger
 <ul>
 <li>If typical person ~ 1.5 m, then</li>
-<li>at <span class="math inline">\(s=30\)</span> m/s, <span class="math inline">\(t = d/s \rightarrow 1.5/30\)</span> = 0.05 secs.</li>
+<li>at <span class="math inline">\(s=30\)</span> m/s, <span class="math inline">\(t = d/s \rightarrow 1.5/30\)</span> = 0.05 secs.
+<ul>
+<li>If individual reaction times are at least .2-3. secs, we need at least 5-6 people in the chain</li>
+</ul></li>
 <li>Helpful to have <span class="math inline">\(n\)</span> participants, where <span class="math inline">\(n&gt;20\)</span> or so.</li>
 </ul></li>
 </ul>
@@ -336,14 +374,14 @@ Rick Gilmore
 <section id="decisions" class="slide level2">
 <h2>Decisions</h2>
 <ul>
-<li>Same hand <del>or dominant</del>?</li>
-<li>Alternate ankle/shoulder <del>or one condition before the other</del>?</li>
+<li>Same hand or dominant?</li>
+<li>Alternate ankle/shoulder or one condition before the other?</li>
 <li>How many trials?
 <ul>
-<li>Fixed number = 3</li>
-<li><del>When reach asymptote?</del>
+<li>Fixed number? How many?</li>
+<li>When reach asymptote?
 <ul>
-<li><del>How decide asymptote?</del></li>
+<li>How decide asymptote?</li>
 </ul></li>
 </ul></li>
 </ul>
@@ -541,10 +579,15 @@ Rick Gilmore
 <p>This talk was produced using <a href="https://quarto.org">Quarto</a>, using the <a href="https://posit.co/products/open-source/rstudio/">RStudio</a> Integrated Development Environment (IDE), version 2026.11.0.203.</p>
 <p>The source files are in R and R Markdown, then rendered to HTML using the <a href="https://revealjs.com">revealJS</a> framework. The HTML slides are hosted in a <a href="https://github.com/psu-psychology/psych-260-2026-fall">GitHub repo</a> and served by GitHub pages: <a href="https://psu-psychology.github.io/psych-260-2026-fall/" class="uri">https://psu-psychology.github.io/psych-260-2026-fall/</a></p>
 </section>
-<section id="references" class="slide level2">
+<section id="references" class="slide level2 smaller scrollable">
 <h2>References</h2>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-Eagles2024-os" class="csl-entry" role="listitem">
+Eagles. (2024). <em>Eagles - life in the fast lane (live on <span>MTV</span> 1994) (official video) [4K]</em>. Youtube. Retrieved from <a href="https://www.youtube.com/watch?v=PhC7Gh84CdY&amp;list=RDPhC7Gh84CdY&amp;start_radio=1">https://www.youtube.com/watch?v=PhC7Gh84CdY&amp;list=RDPhC7Gh84CdY&amp;start_radio=1</a>
+</div>
+</div>
 </section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
