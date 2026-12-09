@@ -25,7 +25,7 @@
     "href": "slides/wk-15-2026-12-09-speed-of-thought.html#prediction",
     "title": "Speed of thought lab",
     "section": "Prediction",
-    "text": "Prediction\n\nWe predict that the speed of nervous system conduction will be…"
+    "text": "Prediction\n\nWe predict that the speed of nervous system conduction will be…\nIn the range of [20, 80]."
   },
   {
     "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#method",
@@ -109,7 +109,7 @@
     "href": "slides/wk-15-2026-12-09-speed-of-thought.html#sum-distance",
     "title": "Speed of thought lab",
     "section": "Sum distance",
-    "text": "Sum distance\n\n\n   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. \n  100.0   110.0   127.5   131.8   147.8   180.0 \n\n\nThe total distance is 1582 cm."
+    "text": "Sum distance\n\n\n   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. \n  118.0   125.5   126.0   128.5   129.5   153.0 \n\n\nThe total distance is 1413 cm."
   },
   {
     "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#measuring-time",
@@ -144,28 +144,28 @@
     "href": "slides/wk-15-2026-12-09-speed-of-thought.html#discussion",
     "title": "Speed of thought lab",
     "section": "Discussion",
-    "text": "Discussion\n\nWe tested the mean speed of neural propagation in a sample of \\(n\\)=12 college-age adults.\nThe mean speed of neural propagation over - trials was -1.8696364 m/s with a range of [-15.82, 15.82] m/s. However, the median was -1.4381818 m/s.\nThis value is/is not in the range we predicted. It is slower by a factor of 2-3.\nThese findings are/are not generally in accord with values we would expect from the literature."
+    "text": "Discussion\n\nWe tested the mean speed of neural propagation in a sample of \\(n\\)=11 college-age adults.\nThe mean speed of neural propagation over - trials was 25.8875493 m/s with a range of [4.2688822, 44.15625] m/s. However, the median was 23.9491525 m/s."
   },
   {
     "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#discussion-1",
     "href": "slides/wk-15-2026-12-09-speed-of-thought.html#discussion-1",
     "title": "Speed of thought lab",
     "section": "Discussion",
-    "text": "Discussion\n\nHow fast is fast?\n\nhttps://share.google/aimode/cPKT0F6cqJlWebE7v\n\nIf a fast visual RT is 200 ms, then how far has the signal traveled?\n\n\\(d=s*t\\), So, @ 40-60 m/s * 0.2 s = 8-12 m.\nIt’s not 8-12 m from your eye to brain and from your brain to your fingers…\nWhere does the signal go?"
+    "text": "Discussion\n\nThis value is in the range we predicted."
   },
   {
     "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#limitations",
     "href": "slides/wk-15-2026-12-09-speed-of-thought.html#limitations",
     "title": "Speed of thought lab",
     "section": "Limitations",
-    "text": "Limitations"
+    "text": "Limitations\n\nSmall sample size of participants.\nTiming was done by hand.\nInexperienced group of participants.\nParticipants might have felt some coercion.\nParticipants were relatively similar in age."
   },
   {
     "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#limitations-1",
     "href": "slides/wk-15-2026-12-09-speed-of-thought.html#limitations-1",
     "title": "Speed of thought lab",
     "section": "Limitations",
-    "text": "Limitations"
+    "text": "Limitations\n\nThe reaction time of the person timing may have played a larger role because of the smaller number of participants."
   },
   {
     "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#how-to-replicateextendmodify",
@@ -6376,7 +6376,7 @@
     "href": "schedule.html#week-16",
     "title": "Schedule",
     "section": "Week 15",
-    "text": "Week 15\n\nMon, Dec 07\nMemory II\n\nSlides: | html |\n\n\n\nWed, Dec 09\nThe speed of thought\n\nExam 03 answer key\n\n\n\nFri, Dec 11\nExam 4 (final) review; The Cerebral Symphony\n\nSlides: | html |",
+    "text": "Week 15\n\nMon, Dec 07\nMemory II\n\nSlides: | html |\n\n\n\nWed, Dec 09\nThe speed of thought\n\nExam 03 answer key\nSlides: | html |\n\n\n\nFri, Dec 11\nExam 4 (final) review; The Cerebral Symphony\n\nSlides: | html |",
     "crumbs": [
       "Schedule"
     ]
@@ -6429,7 +6429,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "The Neurological Bases of Human Behavior",
+    "title": "Schedule",
     "section": "",
     "text": "“A GPS for your mind” (2023)",
     "crumbs": [
@@ -6439,7 +6439,7 @@
   {
     "objectID": "index.html#themes",
     "href": "index.html#themes",
-    "title": "The Neurological Bases of Human Behavior",
+    "title": "Schedule",
     "section": "Themes",
     "text": "Themes\nThere is no more fascinating or challenging field of inquiry than the nature, origin, structure, and functioning of the human mind and the behavior it enables. This course will examine human mental states and observable behaviors from a biological basis, especially focusing on the evolution, development, structure, and functioning of the nervous system.",
     "crumbs": [
@@ -6449,7 +6449,7 @@
   {
     "objectID": "index.html#instructor",
     "href": "index.html#instructor",
-    "title": "The Neurological Bases of Human Behavior",
+    "title": "Schedule",
     "section": "Instructor",
     "text": "Instructor\nRick O. Gilmore, Ph.D. \nProfessor of Psychology\nrog1 AT-SIGN psu PERIOD edu\n\n\nOffice hours\nMonday & Friday, 12:00p - 1:00p in 114 Moore or by appointment: https://doodle.com/mm/rickgilmore/book-a-time\nLab web site: https://gilmore-lab.github.io",
     "crumbs": [
@@ -6459,7 +6459,7 @@
   {
     "objectID": "index.html#teaching-assistant",
     "href": "index.html#teaching-assistant",
-    "title": "The Neurological Bases of Human Behavior",
+    "title": "Schedule",
     "section": "Teaching Assistant",
     "text": "Teaching Assistant\nJingyi He\nGraduate Student in Developmental Psychology\njzh6650@psu.edu AT-SIGN psu PERIOD edu\n\n\nOffice hours\nThursday 11a-12p in 222 Moore or by appointment (via email)",
     "crumbs": [
@@ -6469,7 +6469,7 @@
   {
     "objectID": "index.html#meeting-time-location",
     "href": "index.html#meeting-time-location",
-    "title": "The Neurological Bases of Human Behavior",
+    "title": "Schedule",
     "section": "Meeting time & location",
     "text": "Meeting time & location\nMonday, Wednesday, & Friday, 01:25p-02:15p\n111 Chambers",
     "crumbs": [
@@ -6479,7 +6479,7 @@
   {
     "objectID": "index.html#canvas-site",
     "href": "index.html#canvas-site",
-    "title": "The Neurological Bases of Human Behavior",
+    "title": "Schedule",
     "section": "Canvas site",
     "text": "Canvas site\nMost of the course content will be found on the current site.\nHowever, we will use Canvas to submit assignments and grade them. The Canvas site may be found here:\nhttps://psu.instructure.com/courses/2484891",
     "crumbs": [
@@ -6489,7 +6489,7 @@
   {
     "objectID": "index.html#syllabus",
     "href": "index.html#syllabus",
-    "title": "The Neurological Bases of Human Behavior",
+    "title": "Schedule",
     "section": "Syllabus",
     "text": "Syllabus\nThis website constitutes the most complete and up-to-date version of materials related to this course. A PDF version is also available.",
     "crumbs": [
@@ -12165,6 +12165,23 @@
     "crumbs": [
       "Slides",
       "Wk 15 • Mon Dec 07"
+    ]
+  },
+  {
+    "objectID": "slides/wk-15-2026-12-09-speed-of-thought.html#discussion-2",
+    "href": "slides/wk-15-2026-12-09-speed-of-thought.html#discussion-2",
+    "title": "Speed of thought lab",
+    "section": "Discussion",
+    "text": "Discussion\n\nHow fast is fast?\n\nhttps://share.google/aimode/cPKT0F6cqJlWebE7v\n\nIf a fast visual RT is 200 ms, then how far has the signal traveled?\n\n\\(d=s*t\\), So, @ 40-60 m/s * 0.2 s = 8-12 m.\nIt’s not 8-12 m from your eye to brain and from your brain to your fingers…\nWhere does the signal go?"
+  },
+  {
+    "objectID": "index.html#references",
+    "href": "index.html#references",
+    "title": "Schedule",
+    "section": "References",
+    "text": "References\n\n\n\n\n{{&lt; include _schedule.qmd &gt;}}",
+    "crumbs": [
+      "Home"
     ]
   }
 ]

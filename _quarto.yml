@@ -109,6 +109,8 @@ website:
             href: slides/wk-15-2026-12-07-memory-II.qmd
           - text: "Wk 15 • Exam 03 answer key"
             href: "slides/exam-03-answer-key.qmd"
+          - text: "Wk 15 • Wed Dec 09"
+            href: slides/wk-15-2026-12-09-speed-of-thought.qmd
       #     - text: "Wk 15 • Fri Dec 11"
       #       href: slides/wk-15-2025-12-11-cerebral-symphony.qmd
   repo-url: https://github.com/psu-psychology/psych-260-2026-fall

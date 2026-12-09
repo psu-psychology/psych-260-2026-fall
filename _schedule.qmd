@@ -336,6 +336,7 @@
 *The speed of thought*
 
 - Exam 03 [answer key](slides/exam-03-answer-key.qmd)
+- *Slides*:  | [html](slides/wk-15-2026-12-09-speed-of-thought.qmd) |
 
 ### Fri, Dec 11
 

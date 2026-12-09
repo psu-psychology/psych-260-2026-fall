@@ -2,7 +2,7 @@
 title: "Speed of thought lab"
 format: revealjs
 params:
-  test_data: true
+  test_data: false
 ---
 
 # Preliminaries
@@ -40,7 +40,14 @@ params:
 
 ## Prediction
 
+```{r}
+speed_min <- 20
+speed_max <- 80
+```
+
+
 - We predict that the speed of nervous system conduction will be...
+- In the range of `r paste0("[", speed_min, ", ", speed_max, "]")`.
 
 ## Method
 
@@ -117,7 +124,6 @@ if (params$test_data) {
   distance_all <- googlesheets4::read_sheet(ss, sheet = "distance")
   time <- googlesheets4::read_sheet(ss, sheet = "time")
 }
-
 ```
 
 ## Tidy data
@@ -223,10 +229,14 @@ speed.plot
 
 ## Discussion
 
+```{r}
+mean_speed <- with(time.diff, summary(speed))['Mean']
+in_range <- mean_speed > speed_min & mean_speed < speed_max
+```
+
 - We tested the mean speed of neural propagation in a sample of $n$=`r dim(distance)[1]` college-age adults.
-- The mean speed of neural propagation over `r max(time.diff$trial)` trials was `r with(time.diff, summary(speed))['Mean']` m/s with a range of [`r with(time.diff, summary(speed))['Min.']`, `r with(time.diff, summary(speed))['Max.']`] m/s. However, the median was `r with(time.diff, summary(speed))['Median']` m/s.
-- This value is/is not in the range we predicted. It is slower by a factor of 2-3.
-- These findings are/are not generally in accord with values we would expect from the literature.
+- The mean speed of neural propagation over `r max(time.diff$trial)` trials was `r mean_speed` m/s with a range of [`r with(time.diff, summary(speed))['Min.']`, `r with(time.diff, summary(speed))['Max.']`] m/s. However, the median was `r with(time.diff, summary(speed))['Median']` m/s.
+- This value is `r if_else(in_range, "in", "not in")` the range we predicted.
 
 ## Discussion
 
@@ -239,14 +249,15 @@ speed.plot
 
 ## Limitations
 
-<!-- - Small sample size of participants. -->
-<!-- - Timing was done by hand. -->
-<!-- - Inexperienced group of participants. There was only 1 warm-up trial. -->
-<!-- - Only did one ankle-shoulder measurement. -->
+- Small sample size of participants.
+- Timing was done by hand.
+- Inexperienced group of participants.
+- Participants might have felt some coercion.
+- Participants were relatively similar in age.
 
 ## Limitations
 
-<!-- - The reaction time of the person timing may have played a larger role because of the smaller number of participants. -->
+- The reaction time of the person timing may have played a larger role because of the smaller number of participants.
 
 ## How to replicate/extend/modify
 
