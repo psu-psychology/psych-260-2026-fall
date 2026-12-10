@@ -342,7 +342,7 @@
 
 *Exam 4 (final) review; The Cerebral Symphony*
 
-- *Slides*:  | [html](slides/) |
+- *Slides*:  | [html](slides/wk-15-2026-12-11-cerebral-symphony.qmd) |
 
 ## Finals Week {- #finals-week}
 

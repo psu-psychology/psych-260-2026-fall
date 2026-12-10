@@ -1,0 +1,199 @@
+---
+title: "The Cerebral Symphony"
+format: revealjs
+---
+
+# Preliminaries
+
+---
+
+{{< video https://www.youtube.com/watch?v=7qWbcosJdtU height="70%" width="100%" >}}
+
+-- @Rlzee2010-ll
+
+## Announcements
+
+- Exam 4
+  - Wednesday, December 16, 2026, 4:40p - 6:30p, Business Building 007
+  - 40 questions + bonus
+- SEEQ scores now [live](https://seeq-student-client.k8s.psu.edu/)
+
+## Today's topics
+
+- Exam 4 review
+- Frontiers in neuroscience (time permitting)
+- Careers in neuroscience (time permitting)
+- The Cerebral Symphony
+
+# Exam 4 Review
+
+## History
+
+- Descartes thought `____` about the `____`. What do we think about this structure now?
+- What fluid fills the cerebral ventricles? This fluid was once thought to `____`.
+
+## Methods
+
+- Single unit recordings have `____` spatial and `____` temporal resolution.
+- What whole brain neuroscience imaging method can be used to study nervous system structure AND function?
+
+## Anatomy
+
+- Directional terms, slices
+    + In the human forebrain `____` and superior are analogous to one another.
+- Gross anatomy
+    + The `____` means "little brain" in Latin; it's located adjacent to `_____`.
+    + The `____` and `____` in the midbrain release dopamine.
+    + The `____` controls endocrine and ANS activity.
+
+## Cellular anatomy
+
+- Neurons receive most of their input on the `____` and `____`.
+- Gray matter is made of `____`; white matter is made of `____`.
+    
+## Neurophysiology
+
+- Resting potential
+    + In neuron at rest, `____` inside is greater than outside.
+- Ca++ influx is involved in `____`, `____`, and `____`.
+- When Na+ enters a postsynaptic terminal, it creates what kind of potential?
+
+## Neurophysiology
+
+- Nodes of Ranvier contain lots of `____`-gated channels
+- The *absolute refractory period* occurs when voltage-gated Na+ channels `____`.
+- Synaptic transmission
+    + EPSPs, IPSPs
+
+## Neurochemistry
+
+- 'Big Three' -- Glu, GABA, ACh
+  - Which neurotransmitter is bound at the majority of synapses in the CNS?
+- What factors distinguish neuromodulators (DA, NE, 5-HT, etc.) from other NTs?
+- What does the release of GABA onto a target cell most often do?
+
+## Neurochemistry
+
+- Hormones
+    + Oxytocin and vasopressin are released from `____`.
+    + This structure releases two hormones that affect sleep and circadian rhythms. What is the structure and what are the hormones?
+- Can we readily measure neurotransmitter levels in the brain?
+- Midbrain structures that release dopamine are `_______` and `_______`.
+
+## Disorder and disease
+
+- What structural change in the brain is associated with major depressive disorder and schizophrenia?
+- `_____` is a relatively new, fast-acting drug treatment for depression.
+- True or False: There exist convenient tests for monoamine neurotransmitter levels equivalent to the blood test available for Lithium.
+
+## Disorder and disease
+
+- The evidence linking serotonin deficits to major depressive disorder (MDD) is (very strong/not very strong)?
+
+## Emotion
+
+- What neurotransmitter is released when animals detect differences between anticipated and actual rewards?
+- How does the threat conditioning task induce fear or stress in non-human animals?
+- Difference between *homeostatic* and *allostatic* mechanisms.
+- Steps in the cortisol release pathway.
+
+## Perception and Action
+
+- Where would you find most of the rod photoreceptors in the retina?
+- Retinal ganglion cells and most LGN cells have receptive fields that have a `_____` shape and `____` structure. Hubel & Wiesel found that such cells (were/were not) common in V1.
+- Areas of the cerebral cortex devoted to high tactile acuity and fine motor control are usually (large/small).
+
+## Perception and Action
+
+- Which cells in the retina fire action potentials?
+- Sensory fibers enter the `______` part of the spinal cord; motor fibers exit from the `______` part.
+- What sort of synapse (excitatory or inhibitory) does the Ia afferent from a muscle's stretch receptor make onto the alpha motor neuron that activates the same muscle?
+
+## Perception and action
+
+- What does the vestibulo-ocular reflex do?
+- Both Parkinson's and Huntington's Disease cause disruption in what forebrain structure.
+
+## Memory
+
+- The NMDA receptor (NMDA-R) is involved in this type of associative learning.
+- NMDA receptor opens when sending cell `____` and receiving cell `____`.
+- When LTP occurs, the connection between the sending cells (neuron A) and the receiving cell (neuron B) is altered in what way?
+
+# Frontiers in neuroscience
+
+## Beyond the connectome
+
+![@Bargmann2012-yg Figure 2](https://onlinelibrary.wiley.com/cms/asset/ec4b5eb3-cd44-4372-9cab-f512989d74a0/mfig002.jpg){#fig-bargmann-2012 width="65%"}
+
+## Brain dynamics
+
+![@Breakspear2017-gk Figure 3](https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fnn.4497/MediaObjects/41593_2017_Article_BFnn4497_Fig3_HTML.jpg?as=webp){#fig-breakspear width="45%"}
+
+## Brain/behavior dynamics via AI
+
+:::: {.columns}
+::: {.column width=50%}
+![@Mathis2025-dq](https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41583-025-00996-1/MediaObjects/41583_2025_996_Fig2_HTML.png?as=webp){width="65%"}
+:::
+::: {.column width=50%}
+![@Mathis2025-dq](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41583-025-00996-1/MediaObjects/41583_2025_996_Fig3_HTML.png?as=webp){width="65%" fig-align="right"}
+:::
+::::
+
+## Brain/gut connection
+
+![@Furness2012-dy](https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fnrgastro.2012.32/MediaObjects/41575_2012_Article_BFnrgastro201232_Fig1_HTML.jpg?as=webp){#fig-furness-2012 width="25%"}
+
+## Glia
+
+![@De_Pitta2019-ca](https://media.springernature.com/lw785/springer-static/image/chp%3A10.1007%2F978-3-030-00817-8_1/MediaObjects/332457_1_En_1_Fig1_HTML.png){#fig-de-pitta width="45%"}
+
+## Disorder & disease
+
+![@GBD-2019-Dementia-Forecasting-Collaborators2022-gp Figure 3. Percentage change between 2019 and 2050 in all-age number of individuals with dementia by country.](https://ars.els-cdn.com/content/image/1-s2.0-S2468266721002498-gr3_lrg.jpg){#fig-dementia width="65%"}
+
+# Careers in neuroscience
+
+## Job prospects
+
+>"*Employment in healthcare occupations is projected to grow 15 percent from 2019 to 2029, much faster than the average for all occupations, adding about 2.4 million new jobs. Healthcare occupations are projected to add more jobs than any of the other occupational groups. This projected growth is mainly due to an aging population, leading to greater demand for healthcare services.*"
+
+[U.S. Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/home.htm#:~:text=Employment%20in%20healthcare%20occupations%20is,of%20the%20other%20occupational%20groups.)
+
+## Kinds of jobs
+
+- [Best jobs in health care](https://money.usnews.com/careers/best-jobs/rankings/best-healthcare-jobs)
+- [Careers in neuroscience from indeed.com](https://www.indeed.com/career-advice/finding-a-job/careers-in-neuroscience)
+
+## Improve your prospects
+
+- College is only the end of the beginning
+- Acquire skills
+- B.A./B.S. vs. M.S. vs. Ph.D. vs. Psy.D. vs. M.D. vs. P.A. vs. CRNP vs....
+- Post-bacc job experience
+- Keep networking, keep in touch
+- Don't despair
+
+---
+
+![@Unknown2025-xp](../include/img/pennsylvania-population.png)
+
+## Interviewing
+
+- Getting an interview
+  - Show initiative & impact
+- During interview
+  - Come prepared -- why this job? why this organization?
+  - Dress professionally
+  - Be engaged, ask questions
+  
+# The Cerebral Symphony
+
+---
+
+{{< video https://www.youtube.com/watch?v=ljGMhDSSGFU width="100%" height="70%" >}}
+
+-- @Smalin2011-vr
+
+## References
